@@ -278,6 +278,16 @@
   white-space: nowrap;
 }
 
+/* The saving in money, on its own row under the price. */
+.ugc-row__product-save {
+  grid-column: 1 / -1;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: #c8202f;
+}
+
 /* The saving as an amber tab on the card's top edge, above the photo. It
    overlaps the card by 3px, inside the 4px padding, so it never touches the
    photo or the title. White on amber is 5.4:1. */
@@ -337,6 +347,10 @@
 
   .ugc-row__product-compare {
     font-size: 10px;
+  }
+
+  .ugc-row__product-save {
+    font-size: 12px;
   }
 
   .ugc-row__product-badge {

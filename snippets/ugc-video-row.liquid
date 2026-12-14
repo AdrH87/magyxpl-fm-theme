@@ -205,14 +205,13 @@
                     loading="lazy">
                 {%- endif -%}
                 <span class="ugc-row__product-info">
-          <p style="font-size: 12px; color: #c8202f; text-transform: uppercase; line-height: 1.4; margin-bottom: 0; font-weight: bold;">
-       Świąteczna oferta</p>
-        <span class="ugc-row__product-title">{{ clip_title }}</span>
-           </span>
+                  <span class="ugc-row__product-title">{{ clip_title }}</span>
+                </span>
                 <span class="ugc-row__product-offer">
                   <span class="ugc-row__product-price">{{ offer_price | money }}</span>
                   <s class="ugc-row__product-compare"><span class="visually-hidden">Cena regularna: </span>{{ offer_compare | money }}</s>
                 </span>
+                <span class="ugc-row__product-save">Oszczędzasz {{ offer_compare | minus: offer_price | money | replace: ' ', '&nbsp;' }}</span>
                 <span class="ugc-row__product-badge">-{{ offer_pct }}%</span>
               </a>
             {%- elsif has_product -%}
