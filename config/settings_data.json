@@ -129,7 +129,7 @@
     "show_cart_note": false,
     "cart_drawer_collection": "bestsellers",
     "cart_color_scheme": "scheme-1",
-    "product_card_promo_text": "Świąteczna wyprzedaż: 30% taniej od 2 flakonów!",
+    "product_card_promo_text": "",
     "pm_color_muted": "#707070",
     "pm_color_line": "#e7e7e7",
     "sections": {
@@ -194,11 +194,6 @@
       "12429728106950981667": {
         "type": "shopify://apps/blocky-fraud-blocker/blocks/app-embed/aa25b3bf-c2c5-4359-aa61-7836c225c5a9",
         "disabled": false,
-        "settings": {}
-      },
-      "8218531531362863771": {
-        "type": "shopify://apps/kite-discount-free-gift/blocks/app-embed/2c7302c4-455d-4078-a829-48563ba26089",
-        "disabled": true,
         "settings": {}
       },
       "17809907239693950494": {

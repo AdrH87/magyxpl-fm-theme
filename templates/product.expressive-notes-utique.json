@@ -361,8 +361,20 @@
         "padding_bottom": 36
       }
     },
+    "pdp_scent_notes": {
+      "type": "pdp-scent-notes",
+      "settings": {
+        "color_scheme": "scheme-4",
+        "heading": "Nuty zapachowe",
+        "fallback_description": true,
+        "show_attributes": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
     "scent_breakdown_pqKDL9": {
       "type": "scent-breakdown",
+      "disabled": true,
       "name": "Scent Breakdown",
       "settings": {
         "background_color": "#ffffff",
@@ -1472,6 +1484,7 @@
     "main",
     "you_may_like_agTfti",
     "feature_heighlights_fCUG3E",
+    "pdp_scent_notes",
     "scent_breakdown_pqKDL9",
     "stacks_up_WR4y4d",
     "image_and_text_EFE4gB",
