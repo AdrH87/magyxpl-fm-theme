@@ -1,4 +1,20 @@
 /* pm-home.css: owned by WP-E, loaded from layout/theme.liquid on the index template only.
    Template-level layout only. Section styling lives in the section files:
    pm-s-homepage-hero.css, pm-s-popular-products.css, pm-s-home-category.css, pm-s-makes-different-list.css
-   (each loaded by its section). Nothing needed here yet; kept so the theme.liquid link resolves. */
+   (each loaded by its section). */
+
+/* Plus Jakarta Sans draws letters about 7% larger than Figtree (tryscent.co) at the same font-size.
+   0.5 = Figtree's x-height, so equal px values also look equal. */
+.premium #MainContent {
+  font-size-adjust: 0.5;
+}
+
+/* Browsers reset it on buttons */
+.premium #MainContent button {
+  font-size-adjust: inherit;
+}
+
+/* The finder uses Plus Jakarta Sans on tryscent.co too, so it stays as is */
+.premium #MainContent .fuel06-finder {
+  font-size-adjust: none;
+}
