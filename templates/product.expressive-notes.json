@@ -67,17 +67,17 @@
           "settings": {
             "replace_bundle": true,
             "autoplay_preview": true,
-            "video_1": "shopify://files/videos/nikoolixa_7671692339257085217.mp4",
+            "video_1": "shopify://files/videos/preview_7a02cf7b-a8e0-4502-a10e-7e9f3235323d.stream.mp4",
             "video_url_1": "",
             "caption_1": "Pachnie jak oryginał",
             "show_caption_1": true,
             "product_1": "6x-50ml-parfumflaschen",
-            "video_2": "shopify://files/videos/aniaprzy_7677573659518717217.mp4",
+            "video_2": "shopify://files/videos/preview_92f04d4f-f91f-4092-9ce6-0dde678c41a2.stream.mp4",
             "video_url_2": "",
             "caption_2": "Trzyma się cały dzień",
             "show_caption_2": true,
             "product_2": "3x-50ml-perfume-bottles",
-            "video_3": "shopify://files/videos/tryscenteu_PaulinaO_SzafNr466_9f0a1f51.mov",
+            "video_3": "shopify://files/videos/preview_d3681c45-01bb-4bc8-9c14-de102207fe29.stream.mp4",
             "video_url_3": "",
             "caption_3": "Nie musisz przepłacać",
             "show_caption_3": true,
@@ -283,28 +283,33 @@
         "product_reviews_W3CkbE"
       ],
       "settings": {
+        "layout": "classic",
         "enable_sticky_info": true,
         "color_scheme": "scheme-2",
         "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
         "gallery_layout": "thumbnail_slider",
+        "mobile_thumbnails": "show",
         "media_position": "left",
         "image_zoom": "none",
-        "mobile_thumbnails": "show",
         "hide_variants": false,
         "enable_video_looping": false,
-        "product_info_padding": 5,
         "padding_top": 36,
-        "padding_bottom": 36
+        "padding_bottom": 36,
+        "product_info_padding": 5
       }
     },
     "you_may_like_agTfti": {
       "type": "you-may-like",
       "name": "You May Like",
       "settings": {
+        "color_scheme": "",
         "background_color": "#ffffff",
         "title": "Może Ci się również spodobać",
         "description": "",
         "collection": "bestsellers",
+        "products_count": 5,
         "button_text": "Zobacz wszystkie",
         "button_link": "shopify://collections/bestsellers",
         "padding_top": 0,
@@ -366,8 +371,14 @@
       "settings": {
         "color_scheme": "scheme-4",
         "heading": "Nuty zapachowe",
+        "label_top": "",
+        "label_heart": "",
+        "label_base": "",
         "fallback_description": true,
         "show_attributes": true,
+        "intensity_light": "Lekki",
+        "intensity_medium": "Średni",
+        "intensity_strong": "Mocny",
         "padding_top": 80,
         "padding_bottom": 80
       }
@@ -388,36 +399,51 @@
         "stack_LGQprc": {
           "type": "stack",
           "settings": {
+            "stack_heading": "",
+            "stack_subheading": "",
             "our_stack": "Niezwykła trwałość",
-            "other_brands": "Wysoka cena za markę"
+            "other_brands": "Wysoka cena za markę",
+            "dupes_mark": "no"
           }
         },
         "stack_EkfTtL": {
           "type": "stack",
           "settings": {
+            "stack_heading": "",
+            "stack_subheading": "",
             "our_stack": "Komplementy każdego dnia już od 54,99 zł",
-            "other_brands": "Często produkowane masowo"
+            "other_brands": "Często produkowane masowo",
+            "dupes_mark": "no"
           }
         },
         "stack_EwWwij": {
           "type": "stack",
           "settings": {
+            "stack_heading": "",
+            "stack_subheading": "",
             "our_stack": "Bez testów na zwierzętach",
-            "other_brands": "Niektóre testowane na zwierzętach"
+            "other_brands": "Niektóre testowane na zwierzętach",
+            "dupes_mark": "no"
           }
         },
         "stack_w3Jyyc": {
           "type": "stack",
           "settings": {
+            "stack_heading": "",
+            "stack_subheading": "",
             "our_stack": "Płacisz za jakość, nie za marketing",
-            "other_brands": "Płacisz za nazwę marki"
+            "other_brands": "Płacisz za nazwę marki",
+            "dupes_mark": "no"
           }
         },
         "stack_dXbqXq": {
           "type": "stack",
           "settings": {
+            "stack_heading": "",
+            "stack_subheading": "",
             "our_stack": "Ręcznie tworzone w małej manufakturze",
-            "other_brands": "Wysoka marża na marketing"
+            "other_brands": "Wysoka marża na marketing",
+            "dupes_mark": "no"
           }
         }
       },
@@ -431,12 +457,25 @@
       "disabled": true,
       "name": "Stacks Up",
       "settings": {
+        "color_scheme": "",
         "background_color": "#ffffff",
+        "kicker": "",
         "title": "Dlaczego MagyX?",
         "subtitle": "Rozsądna alternatywa dla drogich marek luksusowych.",
+        "ours_label": "",
+        "ours_note": "",
+        "theirs_label": "",
+        "dupes_label": "",
         "ours_title": "MagyX Perfume",
         "others_title": "Drogie marki luksusowe",
+        "btn_text": "Odkryj MagyX",
+        "btn_url": "",
         "button_url": "#atc_scroll_target",
+        "proof_1": "",
+        "proof_2": "",
+        "yes_label": "Tak",
+        "no_label": "Nie",
+        "partial_label": "Częściowo",
         "padding_top": 12,
         "padding_bottom": 72
       }
@@ -470,10 +509,13 @@
       ],
       "name": "Image and Text",
       "settings": {
+        "color_scheme": "",
         "background_color": "#ffffff",
         "image": "shopify://shop_images/PRODUCTION.webp",
         "video": "shopify://files/videos/MAGYX-SITE02.mp4",
         "rounded_image": true,
+        "eyebrow": "",
+        "layout": "split",
         "image_placement": "0",
         "mobile_image_placement": "under_heading",
         "button_text": "",
@@ -493,6 +535,7 @@
       "disabled": true,
       "name": "Popular Products",
       "settings": {
+        "color_scheme": "",
         "background_color": "#f7f7f7",
         "heading": "BESTSELERS",
         "subheading": "",
@@ -919,10 +962,17 @@
       "disabled": true,
       "name": "Massive Review",
       "settings": {
+        "color_scheme": "",
         "background_color": "#fcfbf9",
         "heading": "Opinie klientów",
         "review_text": "4,7/5 na podstawie ponad 10 400 opinii",
+        "header_rating": 5,
+        "verified_text": "",
+        "initial_count": 20,
+        "columns_desktop": "3",
+        "columns_mobile": "2",
         "button_text": "Zobacz więcej opinii",
+        "loading_text": "Ładowanie opinii...",
         "button_link": "",
         "padding_top": 72,
         "padding_bottom": 72
@@ -1370,10 +1420,17 @@
       "disabled": true,
       "name": "Massive Review",
       "settings": {
+        "color_scheme": "",
         "background_color": "#ffffff",
         "heading": "Opinie klientów",
         "review_text": "4,7/5 na podstawie ponad 10 400 opinii",
+        "header_rating": 5,
+        "verified_text": "",
+        "initial_count": 20,
+        "columns_desktop": "3",
+        "columns_mobile": "2",
         "button_text": "Zobacz więcej opinii",
+        "loading_text": "Ładowanie opinii...",
         "button_link": "",
         "padding_top": 72,
         "padding_bottom": 72
@@ -1388,37 +1445,11 @@
         "initial_count": 6,
         "load_more_count": 6,
         "columns_desktop": "1",
+        "columns_bundle_page": "3",
         "color_scheme": "scheme-1",
         "padding_top": 80,
         "padding_bottom": 80
       }
-    },
-    "1770288371f70b6dc1": {
-      "type": "apps",
-      "disabled": true,
-      "blocks": {
-        "judge_me_reviews_all_reviews_page_6P8674": {
-          "type": "shopify://apps/judge-me-reviews/blocks/all_reviews_page/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
-          "settings": {
-            "max_width": 1200,
-            "review_source": "all",
-            "show_all_reviews_in_same_tab": false,
-            "show_first": "product",
-            "empty_state": "empty_widget"
-          }
-        }
-      },
-      "block_order": [
-        "judge_me_reviews_all_reviews_page_6P8674"
-      ],
-      "settings": {
-        "include_margins": true
-      }
-    },
-    "floating_atc_iegLJM": {
-      "type": "floating-atc",
-      "name": "Floating ATC",
-      "settings": {}
     },
     "image_with_text_guarantee": {
       "type": "image-with-text",
@@ -1464,20 +1495,47 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "image": "shopify://shop_images/MAGYX_Site_02_1.webp",
+        "video": "shopify://files/videos/MAGYX-SITE02.mp4",
         "height": "medium",
         "desktop_image_width": "large",
         "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "overlap",
         "desktop_content_position": "middle",
         "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
+        "content_layout": "overlap",
         "section_color_scheme": "scheme-1",
         "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
         "padding_top": 40,
-        "padding_bottom": 48,
-        "video": "shopify://files/videos/MAGYX-SITE02.mp4"
+        "padding_bottom": 48
       }
+    },
+    "1770288371f70b6dc1": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_all_reviews_page_6P8674": {
+          "type": "shopify://apps/judge-me-reviews/blocks/all_reviews_page/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "max_width": 1200,
+            "review_source": "all",
+            "show_all_reviews_in_same_tab": false,
+            "show_first": "product",
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_all_reviews_page_6P8674"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "floating_atc_iegLJM": {
+      "type": "floating-atc",
+      "name": "Floating ATC",
+      "settings": {}
     }
   },
   "order": [
