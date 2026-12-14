@@ -181,7 +181,7 @@
           "type": "collection",
           "settings": {
             "tab_title": "Bestsellery",
-            "collection": "bestsellers",
+            "collection": "top-sellers",
             "button_text": "Odkryj"
           }
         },
