@@ -16,6 +16,12 @@
           "type": "title",
           "settings": {}
         },
+        "custom_liquid_pmRating": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'pm-review-stats', product: product, mode: 'pdp' %}"
+          }
+        },
         "bundle_content_Fp4nMk": {
           "type": "bundle_content",
           "settings": {
@@ -40,11 +46,11 @@
         },
         "money_back_MmgCRx": {
           "type": "money_back",
+          "disabled": true,
           "settings": {
             "title": "Wypróbuj przez 60 dni, bez ryzyka.",
             "text": "Jeśli produkt nie spełni Twoich oczekiwań, zwrócimy Ci pełną kwotę."
-          },
-          "disabled": true
+          }
         },
         "collapsible_tab_FAAFhb": {
           "type": "collapsible_tab",
@@ -108,12 +114,6 @@
             "content": "<p>Same kompozycje zapachowe nie są objęte prawami własności intelektualnej, dlatego można je zgodnie z prawem odtwarzać i wykorzystywać jako źródło inspiracji. Wyjaśnia to, dlaczego wiele markowych perfum pachnie bardzo podobnie i czasem trudno je od siebie odróżnić.</p><p>Również perfumy MagyX mogą być inspirowane innymi zapachami i opisywane jako należące do tej samej kategorii zapachowej co inne perfumy.</p><p>Wszystkie nazwy zapachów innych marek wymienione na naszej stronie należą wyłącznie do odpowiednich właścicieli praw i służą jedynie jako wskazówka dla klientów. Naszych produktów nie należy w żadnym przypadku mylić z produktami sprzedawanymi pod tymi nazwami.</p><p>MagyX nie jest powiązany z wymienionymi markami zewnętrznymi ani nie jest przez nie wspierane lub polecane.</p>",
             "page": ""
           }
-        },
-        "custom_liquid_pmRating": {
-          "type": "custom_liquid",
-          "settings": {
-            "custom_liquid": "{% render 'pm-review-stats', product: product, mode: 'pdp' %}"
-          }
         }
       },
       "block_order": [
@@ -133,6 +133,7 @@
         "collapsible_tab_Qn8c4p"
       ],
       "settings": {
+        "layout": "classic",
         "enable_sticky_info": true,
         "color_scheme": "scheme-2",
         "media_size": "large",
@@ -145,7 +146,8 @@
         "hide_variants": true,
         "enable_video_looping": false,
         "padding_top": 36,
-        "padding_bottom": 64
+        "padding_bottom": 64,
+        "product_info_padding": 5
       }
     },
     "feature_highlights_F49xPK": {
@@ -181,9 +183,13 @@
         "perks_yTdgqz",
         "perks_7zj6gB"
       ],
+      "disabled": true,
       "name": "Feature Highlights",
       "settings": {
+        "color_scheme": "",
         "background_color": "#ffffff",
+        "show_legacy_ships_from": true,
+        "ships_from_icon": "truck",
         "padding_top": 48,
         "padding_bottom": 48
       }
@@ -196,6 +202,8 @@
           "settings": {
             "stack_heading": "Stężenie olejków zapachowych",
             "stack_subheading": "Więcej olejku = dłuższa trwałość",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "partial"
           }
         },
@@ -204,6 +212,8 @@
           "settings": {
             "stack_heading": "Trwałość do 12 godzin na skórze",
             "stack_subheading": "Dłużej niż większość markowych wód toaletowych",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "partial"
           }
         },
@@ -212,6 +222,8 @@
           "settings": {
             "stack_heading": "Nawet 90% taniej niż oryginał",
             "stack_subheading": "Bez kompromisów w jakości",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "yes"
           }
         },
@@ -220,6 +232,8 @@
           "settings": {
             "stack_heading": "Zapach inspirowany oryginałem",
             "stack_subheading": "Oparty na tych samych akordach zapachowych",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "yes"
           }
         },
@@ -228,6 +242,8 @@
           "settings": {
             "stack_heading": "Dostawa w 48 godzin",
             "stack_subheading": "Bez wychodzenia z domu",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "partial"
           }
         },
@@ -236,6 +252,8 @@
           "settings": {
             "stack_heading": "Nietestowane na zwierzętach",
             "stack_subheading": "Bez ftalanów i parabenów",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "partial"
           }
         },
@@ -244,6 +262,8 @@
           "settings": {
             "stack_heading": "60-dniowa gwarancja zwrotu pieniędzy",
             "stack_subheading": "Zapach Ci nie odpowiada? Oddamy całą kwotę, bez pytań",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "no"
           }
         }
@@ -258,14 +278,27 @@
         "stack_Va3wDh"
       ],
       "settings": {
+        "color_scheme": "",
         "background_color": "#ffffff",
+        "kicker": "",
         "title": "Jak wypada MagyX",
         "subtitle": "",
+        "ours_label": "",
+        "ours_note": "",
+        "theirs_label": "",
+        "dupes_label": "Inne zamienniki",
+        "ours_title": "MagyX Perfume",
+        "others_title": "Drogie marki luksusowe",
         "btn_text": "Zobacz bestsellery",
         "btn_url": "shopify://collections/bestsellers",
+        "button_url": "#atc_scroll_target",
+        "proof_1": "",
+        "proof_2": "",
+        "yes_label": "Tak",
+        "no_label": "Nie",
+        "partial_label": "Częściowo",
         "padding_top": 56,
-        "padding_bottom": 32,
-        "dupes_label": "Inne zamienniki"
+        "padding_bottom": 32
       }
     },
     "image_and_text_UE4e9i": {
@@ -277,7 +310,8 @@
             "content": "Produkcja w UE. Bez szkodliwej chemii.",
             "heading_type": "h2",
             "font_size": 32,
-            "mobile_font_size": 24
+            "mobile_font_size": 24,
+            "text_color": "#000000"
           }
         },
         "text_reh8Cx": {
@@ -285,7 +319,8 @@
           "settings": {
             "content": "<p>Produkowane w zakładach na terenie UE, ze składników i według receptur zgodnych z wymogami IFRA.</p><ul><li>Bez ftalanów</li><li>Bez parabenów</li><li>Wegańskie</li><li>Nietestowane na zwierzętach</li><li>Z certyfikatem IFRA</li><li>Opracowane zgodnie z normami UE</li><li>Bez znanych substancji zaburzających gospodarkę hormonalną</li></ul><p>Tworzymy perfumy zgodnie z rygorystycznymi europejskimi normami kosmetycznymi</p>",
             "mobile_content": "",
-            "font_size": 18
+            "font_size": 18,
+            "text_color": "#000000"
           }
         }
       },
@@ -294,11 +329,17 @@
         "text_reh8Cx"
       ],
       "settings": {
+        "color_scheme": "",
         "background_color": "#ffffff",
         "image": "shopify://shop_images/PRODUCTION.webp",
+        "video": "shopify://files/videos/MAGYX-SITE02.mp4",
         "rounded_image": true,
+        "eyebrow": "",
+        "layout": "split",
         "image_placement": "1",
         "mobile_image_placement": "under_heading",
+        "button_text": "",
+        "button_url": "",
         "columns_gap": 40,
         "rows_gap": 20,
         "content_alignment": "center",
@@ -306,8 +347,7 @@
         "padding_top": 64,
         "padding_bottom": 48,
         "mobile_padding_top": 40,
-        "mobile_padding_bottom": 40,
-        "video": "shopify://files/videos/MAGYX-SITE02.mp4"
+        "mobile_padding_bottom": 40
       }
     },
     "pm_reviews": {
@@ -319,20 +359,11 @@
         "initial_count": 6,
         "load_more_count": 6,
         "columns_desktop": "1",
+        "columns_bundle_page": "3",
         "color_scheme": "scheme-1",
         "padding_top": 48,
         "padding_bottom": 64
       }
-    },
-    "1751863713a9594609": {
-      "type": "apps",
-      "settings": {
-        "include_margins": true
-      }
-    },
-    "floating-atc": {
-      "type": "floating-atc",
-      "settings": {}
     },
     "image_with_text_guarantee": {
       "type": "image-with-text",
@@ -378,20 +409,30 @@
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "image": "shopify://shop_images/MAGYX_Site_02_1.webp",
+        "video": "shopify://files/videos/MAGYX-SITE02.mp4",
         "height": "medium",
         "desktop_image_width": "large",
         "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "overlap",
         "desktop_content_position": "middle",
         "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
+        "content_layout": "overlap",
         "section_color_scheme": "scheme-1",
         "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
         "padding_top": 40,
-        "padding_bottom": 48,
-        "video": "shopify://files/videos/MAGYX-SITE02.mp4"
+        "padding_bottom": 48
       }
+    },
+    "1751863713a9594609": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "floating-atc": {
+      "type": "floating-atc",
+      "settings": {}
     }
   },
   "order": [
