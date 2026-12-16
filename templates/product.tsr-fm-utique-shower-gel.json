@@ -25,7 +25,11 @@
         },
         "inspired_by_gel": {
           "type": "inspired_by",
-          "settings": {}
+          "settings": {
+            "label": "Inspiracja",
+            "show_retail_price": true,
+            "retail_label": ""
+          }
         },
         "selling_points_gel": {
           "type": "selling_points",
@@ -82,6 +86,7 @@
         "@media screen and (min-width: 990px) {.pm-pdp {box-sizing: border-box; max-width: 1348px; margin: 0 auto; padding: 32px 40px 0; } .pm-pdp .product.grid {grid-template-columns: 732fr 488fr; column-gap: 48px; } .product__info-container {max-width: none; padding: 0; }}"
       ],
       "settings": {
+        "layout": "editorial",
         "enable_sticky_info": true,
         "color_scheme": "scheme-1",
         "media_size": "large",
@@ -95,7 +100,7 @@
         "enable_video_looping": false,
         "padding_top": 0,
         "padding_bottom": 8,
-        "layout": "editorial"
+        "product_info_padding": 5
       }
     },
     "new_scents_rail": {
@@ -210,11 +215,18 @@
     },
     "scent_notes_gel": {
       "type": "pdp-scent-notes",
+      "disabled": true,
       "settings": {
         "color_scheme": "scheme-4",
         "heading": "Nuty zapachowe",
+        "label_top": "",
+        "label_heart": "",
+        "label_base": "",
         "fallback_description": true,
         "show_attributes": true,
+        "intensity_light": "Lekki",
+        "intensity_medium": "Średni",
+        "intensity_strong": "Mocny",
         "padding_top": 80,
         "padding_bottom": 80
       }
@@ -227,6 +239,8 @@
           "settings": {
             "stack_heading": "Formuła Biohydration Plus™",
             "stack_subheading": "Pielęgnuje i nawilża skórę",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "no"
           }
         },
@@ -235,6 +249,8 @@
           "settings": {
             "stack_heading": "Aksamitna piana",
             "stack_subheading": "Obficie się pieni i jest delikatna dla skóry",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "no"
           }
         },
@@ -243,6 +259,8 @@
           "settings": {
             "stack_heading": "Delikatnie oczyszcza",
             "stack_subheading": "Nie wysusza skóry",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "no"
           }
         },
@@ -251,6 +269,8 @@
           "settings": {
             "stack_heading": "Uwodzicielski zapach",
             "stack_subheading": "Pozostawia na skórze relaksujący aromat",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "no"
           }
         },
@@ -259,6 +279,8 @@
           "settings": {
             "stack_heading": "Do każdego rodzaju skóry",
             "stack_subheading": "Delikatny i nawilżający",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "yes"
           }
         },
@@ -267,6 +289,8 @@
           "settings": {
             "stack_heading": "Nietestowane na zwierzętach",
             "stack_subheading": "Czyste składniki, bezpieczne dla skóry",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "no"
           }
         },
@@ -275,6 +299,8 @@
           "settings": {
             "stack_heading": "60-dniowa gwarancja zwrotu pieniędzy",
             "stack_subheading": "Nie jesteś w pełni zadowolony? Oddamy całą kwotę, bez pytań",
+            "our_stack": "",
+            "other_brands": "",
             "dupes_mark": "no"
           }
         }
@@ -298,10 +324,16 @@
         "ours_note": "Biohydration Plus™",
         "theirs_label": "Zwykłe żele",
         "dupes_label": "Inne alternatywy",
+        "ours_title": "MagyX Perfume",
+        "others_title": "Drogie marki luksusowe",
         "btn_text": "Zobacz bestsellery",
         "btn_url": "shopify://collections/bestsellers",
+        "button_url": "#atc_scroll_target",
         "proof_1": "Dostawa w 48 godzin",
         "proof_2": "Ponad 10 000 zadowolonych klientów",
+        "yes_label": "Tak",
+        "no_label": "Nie",
+        "partial_label": "Częściowo",
         "padding_top": 80,
         "padding_bottom": 80
       }
@@ -315,7 +347,8 @@
             "content": "Produkcja w UE. Bez szkodliwej chemii.",
             "heading_type": "h2",
             "font_size": 30,
-            "mobile_font_size": 22
+            "mobile_font_size": 22,
+            "text_color": "#000000"
           }
         },
         "text_EadgxE": {
@@ -323,7 +356,8 @@
           "settings": {
             "content": "<p>Produkowane w zakładach na terenie UE, ze składników i według receptur zgodnych z wymogami IFRA.</p><ul><li>Bez ftalanów</li><li>Bez parabenów</li><li>Wegańskie</li><li>Nietestowane na zwierzętach</li><li>Z certyfikatem IFRA</li><li>Opracowane zgodnie z normami UE</li><li>Bez znanych substancji zaburzających gospodarkę hormonalną</li></ul><p>Tworzymy żele pod prysznic zgodnie z rygorystycznymi europejskimi normami kosmetycznymi</p>",
             "mobile_content": "",
-            "font_size": 16
+            "font_size": 16,
+            "text_color": "#000000"
           }
         }
       },
@@ -331,12 +365,19 @@
         "heading_C4wDpL",
         "text_EadgxE"
       ],
+      "disabled": true,
       "settings": {
+        "color_scheme": "scheme-1",
         "background_color": "#ffffff",
         "image": "shopify://shop_images/PRODUCTION.webp",
+        "video": "shopify://files/videos/MAGYX-SITE02.mp4",
         "rounded_image": true,
+        "eyebrow": "Bez szkodliwej chemii",
+        "layout": "split",
         "image_placement": "1",
         "mobile_image_placement": "under_heading",
+        "button_text": "",
+        "button_url": "",
         "columns_gap": 40,
         "rows_gap": 20,
         "content_alignment": "center",
@@ -344,14 +385,8 @@
         "padding_top": 72,
         "padding_bottom": 72,
         "mobile_padding_top": 40,
-        "mobile_padding_bottom": 40,
-        "color_scheme": "scheme-1",
-        "eyebrow": "Bez szkodliwej chemii",
-        "layout": "split",
-        "video": "shopify://files/videos/MAGYX-SITE02.mp4",
-        "button_text": ""
-      },
-      "disabled": true
+        "mobile_padding_bottom": 40
+      }
     },
     "massive_review_hBB37C": {
       "type": "massive-review",
@@ -770,10 +805,17 @@
       "disabled": true,
       "name": "Massive Review",
       "settings": {
+        "color_scheme": "",
         "background_color": "#ffffff",
         "heading": "Opinie klientów",
         "review_text": "4,7/5 na podstawie ponad 10 400 opinii",
+        "header_rating": 5,
+        "verified_text": "",
+        "initial_count": 20,
+        "columns_desktop": "3",
+        "columns_mobile": "2",
         "button_text": "Zobacz więcej opinii",
+        "loading_text": "Ładowanie opinii...",
         "button_link": "",
         "padding_top": 72,
         "padding_bottom": 72
@@ -1220,10 +1262,17 @@
       ],
       "name": "Massive Review",
       "settings": {
+        "color_scheme": "",
         "background_color": "#ffffff",
         "heading": "Opinie klientów",
         "review_text": "4,7/5 na podstawie ponad 10 400 opinii",
+        "header_rating": 5,
+        "verified_text": "",
+        "initial_count": 20,
+        "columns_desktop": "3",
+        "columns_mobile": "2",
         "button_text": "Zobacz więcej opinii",
+        "loading_text": "Ładowanie opinii...",
         "button_link": "",
         "padding_top": 72,
         "padding_bottom": 72
