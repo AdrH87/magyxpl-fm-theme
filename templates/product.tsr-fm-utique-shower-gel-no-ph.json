@@ -26,7 +26,7 @@
         "ph_badges_gel": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{% render 'ph-badges', icon_2: 'layers', chip_2: 'Pasuje do perfum UTIQUE', icon_3: 'leaf', chip_3: 'Wegański' %}"
+            "custom_liquid": "{% render 'ph-badges', icon_2: 'layers', chip_2: 'Pasuje do perfum UTIQUE', icon_3: 'drop', chip_3: 'Biohydration Plus™', icon_4: 'sparkle', chip_4: 'Aksamitna piana, gładka skóra', icon_5: 'leaf', chip_5: 'Wegański', layout: 'list' %}"
           }
         },
         "inspired_by_gel": {
@@ -40,9 +40,9 @@
         "selling_points_gel": {
           "type": "selling_points",
           "settings": {
-            "benefit_1": "Formuła Biohydration Plus™ pielęgnuje i nawilża skórę",
-            "benefit_2": "Aksamitna piana oczyszcza delikatnie i nie wysusza skóry",
-            "benefit_3": "Uwodzicielski zapach, który zostaje na skórze"
+            "benefit_1": "",
+            "benefit_2": "",
+            "benefit_3": ""
           }
         },
         "scent_description_gel": {
@@ -79,8 +79,8 @@
       "block_order": [
         "custom_rating_text_ehyqmQ",
         "title_DkyBTh",
-        "ph_badges_gel",
         "inspired_by_gel",
+        "ph_badges_gel",
         "selling_points_gel",
         "scent_description_gel",
         "buy_box_gel",
@@ -176,7 +176,8 @@
         "steps_title": "Jak stosować",
         "padding_top": 96,
         "padding_bottom": 96
-      }
+      },
+      "disabled": true
     },
     "ph_layering": {
       "type": "ph-layering",
@@ -205,7 +206,8 @@
         "button_link": "shopify://collections/all",
         "padding_top": 96,
         "padding_bottom": 96
-      }
+      },
+      "disabled": true
     },
     "stacks_up_gel": {
       "type": "stacks-up",
@@ -1292,8 +1294,8 @@
         "open_first_collapsible_row": false,
         "image_ratio": "adapt",
         "desktop_layout": "image_second",
-        "padding_top": 96,
-        "padding_bottom": 80
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "new_scents_rail": {
@@ -1312,11 +1314,11 @@
         "button_link": "shopify://collections/neue-angesagte-dufte",
         "padding_top": 16,
         "padding_bottom": 80
-      }
+      },
+      "disabled": true
     },
     "scent_notes_gel": {
       "type": "pdp-scent-notes",
-      "disabled": true,
       "settings": {
         "color_scheme": "scheme-4",
         "heading": "Nuty zapachowe",
@@ -1359,7 +1361,6 @@
         "heading_C4wDpL",
         "text_EadgxE"
       ],
-      "disabled": true,
       "settings": {
         "color_scheme": "scheme-1",
         "background_color": "#ffffff",
@@ -1386,19 +1387,31 @@
       "type": "floating-atc",
       "name": "Floating ATC",
       "settings": {}
+    },
+    "fmx_product_rail": {
+      "type": "fmx-product-rail",
+      "settings": {
+        "heading": "Odkryj nasze nowe zapachy",
+        "collection": "utique-zel-pod-prysznic",
+        "products_count": 10,
+        "color_scheme": "scheme-1",
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
     }
   },
   "order": [
     "main",
-    "ph_duo",
-    "ph_layering",
+    "fmx_product_rail",
+    "faq_gel",
+    "scent_notes_gel",
     "stacks_up_gel",
+    "image_and_text_gel",
     "massive_review_hBB37C",
     "massive_review_Ky3WdJ",
-    "faq_gel",
+    "ph_duo",
+    "ph_layering",
     "new_scents_rail",
-    "scent_notes_gel",
-    "image_and_text_gel",
     "floating_atc_iegLJM"
   ]
 }
