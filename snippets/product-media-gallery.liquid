@@ -7,6 +7,7 @@
   see bundle-image-alt / storefront-country) followed by the shared marketing images in the page language (Polish by default).
   Editorial product page (1:1 FM pass, 30.10.2026): FM's gallery, i.e. the product image only (no marketing slides)
   plus FM's "~95% scent match" tag; the classic callers keep their marketing images.
+  Exception: product.tsr-fm-utique-shower-gel adds its own shower gel marketing images (see extra_images).
 {% endcomment %}
 {% if product == blank %}
   {% assign product = product_param %}
@@ -43,6 +44,23 @@
       assign marketing_images = pl_marketing_images
     endif
   endunless
+
+  # Images shown after the product image. The UTIQUE shower gel template gets its own marketing_images entry
+  # (matched by entry ID), in every language, so the perfume images never show on gels and the gel images never show elsewhere.
+  assign extra_images = marketing_images
+  assign gel_images = false
+  if template.suffix == 'tsr-fm-utique-shower-gel' and section.settings.layout != blank
+    unless product.tags contains 'own_gallery'
+      for entry in shop.metaobjects['marketing_images'].values
+        assign entry_id = entry.system.id | append: ''
+        if entry_id contains '380142715139'
+          assign extra_images = entry.images.value
+          assign gel_images = true
+          break
+        endif
+      endfor
+    endunless
+  endif
 
   # Bundle graphic for this visitor: bundle_<storefront country>, then bundle_pl, then the first image.
   # Root-domain markets (incl. the DE fallback) count as Poland, see snippets/storefront-country.
@@ -85,6 +103,10 @@
   assign marketing_width = 1500
   if pm_editorial == false and product.tags contains 'local_image'
     assign marketing_width = 450
+  endif
+  # Gel images sit 2-up on desktop, so they load at most 1000px wide (see srcset below)
+  if gel_images
+    assign marketing_width = 800
   endif
   assign slide_index = 0
 %}
@@ -143,11 +165,15 @@
             {%- endif -%}
           {%- endif -%}
         {%- endfor -%}
-        {%- if marketing_images != blank -%}
-          {%- for image in marketing_images -%}
+        {%- if extra_images != blank -%}
+          {%- for image in extra_images -%}
             {%- assign slide_index = slide_index | plus: 1 -%}
             <img
               src="{{ image | image_url: width: marketing_width }}"
+              {% if gel_images %}
+                srcset="{{ image | image_url: width: 400 }} 400w, {{ image | image_url: width: 600 }} 600w, {{ image | image_url: width: 800 }} 800w, {{ image | image_url: width: 1000 }} 1000w"
+                sizes="(min-width: 990px) 25vw, calc(100vw - 68px)"
+              {% endif %}
               alt="{{ image.alt | escape }}"
               height="{{ image.height }}"
               width="{{ image.width }}"
@@ -240,8 +266,8 @@
               class="{{ thumb_class }}" />
           {%- endif -%}
         {%- endfor -%}
-        {%- if marketing_images != blank -%}
-          {%- for image in marketing_images -%}
+        {%- if extra_images != blank -%}
+          {%- for image in extra_images -%}
             <img
               id="slider-thumbnail-{{ forloop.index0 }}"
               src="{{ image | image_url: width: 150, height: 150 }}"

@@ -1,0 +1,13 @@
+{% comment %}
+  ph-badges: up to 3 short icon labels under the product title (shower gel template).
+  Usage: {% render 'ph-badges', icon_1: 'flame', chip_1: 'Z feromonami', icon_2: 'leaf', chip_2: 'Wegański' %}
+  Icons: any name snippets/ph-icon.liquid knows.
+{% endcomment %}
+{%- if chip_1 != blank or chip_2 != blank or chip_3 != blank -%}
+  {{ 'ph-pheromone.css' | asset_url | stylesheet_tag }}
+  <ul class="ph-chips" role="list">
+    {%- if chip_1 != blank -%}<li class="ph-chip ph-chip--first">{%- render 'ph-icon', icon: icon_1, size: 15, stroke: 1.7 -%}{{ chip_1 | escape }}</li>{%- endif -%}
+    {%- if chip_2 != blank -%}<li class="ph-chip">{%- render 'ph-icon', icon: icon_2, size: 15, stroke: 1.7 -%}{{ chip_2 | escape }}</li>{%- endif -%}
+    {%- if chip_3 != blank -%}<li class="ph-chip">{%- render 'ph-icon', icon: icon_3, size: 15, stroke: 1.7 -%}{{ chip_3 | escape }}</li>{%- endif -%}
+  </ul>
+{%- endif -%}
