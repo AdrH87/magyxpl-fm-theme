@@ -1,0 +1,747 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "fmx-main-product",
+      "blocks": {
+        "custom_rating_text_6nA37B": {
+          "type": "custom_rating_text",
+          "settings": {
+            "text": "Ponad 10 000 zweryfikowanych miłośników zapachów",
+            "rating": ""
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "inspired_by_CYaPpm": {
+          "type": "inspired_by",
+          "settings": {}
+        },
+        "fmx_selling_points": {
+          "type": "selling_points",
+          "settings": {
+            "benefit_1": "30% olejku perfumowanego – zapach na 12+ godzin",
+            "benefit_2": "95% zgodności zapachu z oryginałem",
+            "benefit_3": "Bez ftalanów i parabenów"
+          }
+        },
+        "variant_picker_gKeDLd": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_breaker_fm": {
+          "type": "quantity_breaker",
+          "settings": {
+            "show_quantity_breaker": false,
+            "picker_collection": "",
+            "size_order": "100,50,30",
+            "default_size": "50",
+            "hide_sizes": ""
+          }
+        }
+      },
+      "block_order": [
+        "custom_rating_text_6nA37B",
+        "title",
+        "inspired_by_CYaPpm",
+        "fmx_selling_points",
+        "variant_picker_gKeDLd",
+        "quantity_breaker_fm"
+      ],
+      "custom_css": [],
+      "settings": {
+        "fmx_font_body": "figtree_n4",
+        "fmx_font_heading": "figtree_n8",
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "hide_media": true,
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "mobile_thumbnails": "hide",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 8
+      }
+    },
+    "fmx_product_rail": {
+      "type": "fmx-product-rail",
+      "settings": {
+        "heading": "Odkryj nasze nowe zapachy",
+        "collection": "intense-1",
+        "products_count": 10,
+        "color_scheme": "scheme-1",
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
+    "fmx_faq": {
+      "type": "fmx-faq",
+      "blocks": {
+        "scent_notes": {
+          "type": "scent_notes",
+          "settings": {
+            "heading": "Nuty zapachowe i składniki"
+          }
+        },
+        "collapsible_row_1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Czy to woda perfumowana?",
+            "row_content": "<p>Nasze zapachy to znacznie więcej niż zwykła woda perfumowana. W MagyX dostajesz wysokiej jakości Eau de Parfum (EDP) o stężeniu olejku perfumowanego 30%, co gwarantuje długotrwały zapach, świetną projekcję i głębię.</p><p>W przeciwieństwie do lekkich mgiełek do ciała czy wód zapachowych nasze kompozycje stworzone są tak, by utrzymywać się na skórze 12 godzin i dłużej. Ciesz się intensywnym, dopracowanym zapachem za ułamek ceny luksusowych marek.</p>"
+          }
+        },
+        "collapsible_row_2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Co oznacza 30% olejku perfumowanego?",
+            "row_content": "<p>Procent określa stężenie czystych olejków zapachowych w produkcie. W naszym przypadku 30% koncentracji oznacza:</p><p>✔️ Klasyfikację jako Eau de Parfum (EDP) – jeden z najintensywniejszych typów perfum do codziennego noszenia.</p><p>✔️ Wysoką zawartość olejków, która daje świetną trwałość. Zapach jest wyczuwalny na skórze 12 godzin i dłużej.</p><p>✔️ Mocną projekcję i głębię. Zapach rozwija się warstwami i zachowuje bogaty, trwały charakter.</p><p>Dla porównania: zwykła Eau de Toilette zawiera często 5–15% olejków zapachowych. Z 30% dostajesz intensywny, długotrwały zapach wysokiej jakości w przystępnej cenie.</p>"
+          }
+        },
+        "collapsible_row_3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Czy zapachy pachną jak perfumy projektantów, którymi są inspirowane?",
+            "row_content": "<p>Nasze zapachy powstały, by uchwycić charakter popularnych perfum projektantów. To inspirowane interpretacje o 95% zgodności zapachu z oryginałem.</p>"
+          }
+        },
+        "collapsible_row_4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Jak długo utrzymuje się zapach?",
+            "row_content": "<p>Dzięki 30% olejku perfumowanego zapach utrzymuje się na skórze 12 godzin i dłużej. Trwałość zależy od typu skóry i sposobu aplikacji. Najlepszy efekt uzyskasz, psikając na punkty pulsu na czystą, nawilżoną skórę.</p>"
+          }
+        },
+        "collapsible_row_5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Czy Wasze perfumy są wegańskie i nietestowane na zwierzętach?",
+            "row_content": "<p>Tak. Nasze perfumy są <strong>wegańskie</strong> i <strong>nietestowane na zwierzętach</strong>.</p>"
+          }
+        },
+        "collapsible_row_6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Czy mogę zwrócić perfumy, jeśli zapach mi nie podejdzie?",
+            "row_content": "<p>Tak. Dajemy 60 dni gwarancji zwrotu pieniędzy. Jeśli nie jesteś w pełni zadowolony, odeślij produkt w ciągu 60 dni, a oddamy Ci pieniądze.</p>"
+          }
+        },
+        "collapsible_row_7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Jaki jest czas dostawy?",
+            "row_content": "<p>Dostawa w 48 godzin na terenie Polski. Bezpieczna wysyłka z InPost.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "scent_notes",
+        "collapsible_row_1",
+        "collapsible_row_2",
+        "collapsible_row_3",
+        "collapsible_row_4",
+        "collapsible_row_5",
+        "collapsible_row_6",
+        "collapsible_row_7"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Najczęstsze pytania",
+        "heading_alignment": "center",
+        "closing_text": "",
+        "color_scheme": "scheme-1",
+        "open_first_collapsible_row": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "fmx_stacks_up": {
+      "type": "fmx-stacks-up",
+      "blocks": {
+        "stack_bYEPRF": {
+          "type": "stack",
+          "settings": {
+            "stack_heading": "Koncentracja zapachu",
+            "stack_subheading": "Więcej olejku = dłuższa trwałość",
+            "dupes_mark": "no"
+          }
+        },
+        "stack_6Lb6R6": {
+          "type": "stack",
+          "settings": {
+            "stack_heading": "Trzyma się skóry 12+ godzin",
+            "stack_subheading": "Dłużej niż większość designerskich EDT",
+            "dupes_mark": "no"
+          }
+        },
+        "stack_CD4imb": {
+          "type": "stack",
+          "settings": {
+            "stack_heading": "90% taniej niż u projektanta",
+            "stack_subheading": "Bez kompromisów w jakości",
+            "dupes_mark": "yes"
+          }
+        },
+        "stack_ERHc6h": {
+          "type": "stack",
+          "settings": {
+            "stack_heading": "95% zgodności z oryginałem",
+            "stack_subheading": "Stworzone na tych samych akordach",
+            "dupes_mark": "no"
+          }
+        },
+        "stack_RUmWyb": {
+          "type": "stack",
+          "settings": {
+            "stack_heading": "Dostawa w 48 godzin",
+            "stack_subheading": "Bez czekania i biegania po sklepach",
+            "dupes_mark": "no"
+          }
+        },
+        "stack_MD4Nma": {
+          "type": "stack",
+          "settings": {
+            "stack_heading": "Formuła nietestowana na zwierzętach",
+            "stack_subheading": "Czyste składniki, bezpieczne dla skóry",
+            "dupes_mark": "no"
+          }
+        },
+        "stack_P8fdyi": {
+          "type": "stack",
+          "settings": {
+            "stack_heading": "60 dni gwarancji zwrotu pieniędzy",
+            "stack_subheading": "Pokochasz albo oddamy pieniądze, bez pytań",
+            "dupes_mark": "no"
+          }
+        }
+      },
+      "block_order": [
+        "stack_bYEPRF",
+        "stack_6Lb6R6",
+        "stack_CD4imb",
+        "stack_ERHc6h",
+        "stack_RUmWyb",
+        "stack_MD4Nma",
+        "stack_P8fdyi"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "kicker": "MAGYX vs oryginał",
+        "title": "Jak wypada MAGYX",
+        "ours_label": "MAGYX",
+        "ours_note": "30% koncentracji",
+        "theirs_label": "Marki projektanckie",
+        "dupes_enable": true,
+        "dupes_label": "Inne zamienniki",
+        "btn_text": "Przeglądaj bestsellery",
+        "btn_url": "/collections/bestsellers",
+        "proof_1": "Trzyma 12+ godzin",
+        "proof_2": "Uwielbiany przez 10 000+",
+        "yes_label": "Tak",
+        "no_label": "Nie",
+        "padding_top": 80,
+        "padding_bottom": 32
+      }
+    },
+    "fmx_image_and_text": {
+      "type": "fmx-image-and-text",
+      "blocks": {
+        "heading_1": {
+          "type": "heading",
+          "settings": {
+            "content": "Żadnych tanich importów. Produkowane bez agresywnej chemii.",
+            "heading_type": "h2",
+            "font_size": 32,
+            "mobile_font_size": 24,
+            "text_color": "#000000"
+          }
+        },
+        "text_2": {
+          "type": "text",
+          "settings": {
+            "content": "<p>Produkowane w zakładach na terenie UE ze składników i kompozycji spełniających wymogi IFRA.</p><ul><li>Bez ftalanów</li><li>Bez parabenów</li><li>Wegańskie</li><li>Nietestowane na zwierzętach</li><li>Zgodne z IFRA</li><li>Opracowane według standardów UE</li><li>Bez znanych substancji zaburzających gospodarkę hormonalną</li></ul><p>Tworzymy perfumy zgodnie z rygorystycznymi europejskimi standardami kosmetycznymi</p>",
+            "mobile_content": "",
+            "font_size": 18,
+            "text_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "heading_1",
+        "text_2"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "video": "shopify://files/videos/MAGYX-SITE02.mp4",
+        "video_start": 70,
+        "rounded_image": true,
+        "eyebrow": "Produkowane bez agresywnej chemii",
+        "layout": "split",
+        "image_placement": "1",
+        "mobile_image_placement": "under_heading",
+        "button_text": "Dowiedz się więcej",
+        "button_url": "/pages/about-us",
+        "content_alignment": "center",
+        "blocks_gap": 24,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40
+      }
+    },
+    "fmx_reviews": {
+      "type": "fmx-reviews",
+      "blocks": {
+        "review_WVTMe7": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/Aleksandra_Kosin.jpg",
+            "content": "<p>„To moje pierwsze zakupy i jestem zachwycony. Już nigdy nie kupię perfum gdzie indziej. Wcześniej nie udało mi się znaleźć odpowiednika, który tak wiernie i równomiernie odtwarzałby zapach oryginału.”</p>",
+            "author": "Kamil P.",
+            "date": "1 dzień temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_gRwz97": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_8.35.55_AM.jpg",
+            "content": "<p>„Świetny produkt! Bardzo przystępna cenowo alternatywa dla markowych perfum. Zapach długo się utrzymuje i jest wart swojej ceny.”</p>",
+            "author": "Ewa M.",
+            "date": "4 miesiące temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_K8wphY": {
+          "type": "review",
+          "settings": {
+            "content": "<p>„To najlepszy zapach, jaki czułam od bardzo dawna. Jego nuty wprawiają mnie w zachwyt. Na stałe zagości w mojej kolekcji.”</p>",
+            "author": "Janina W.",
+            "date": "2 dni temu",
+            "rating": 4,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_MrtGc3": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/2026-07-02_16h41_42.png",
+            "content": "<p>„Wszystkie trzy otrzymane zapachy są bardzo dobre. Długo się utrzymują i pachną tak, jak powinny. Jedynie czas oczekiwania na dostawę mnie rozczarował. Ale szczerze mówiąc, złożyłam już drugie zamówienie, więc po prostu warto uzbroić się w cierpliwość. Haha!<br/>”</p>",
+            "author": "Klara P.",
+            "date": "2 dni temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_7GD7xg": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/Chiara_Onorini_2.jpg",
+            "content": "<p>„Długo bezskutecznie szukałam zapachów, które pachną luksusowo i długo się utrzymują. Te są dokładnie tym, czego szukałam.”</p>",
+            "author": "Tosia N.",
+            "date": "2 dni temu",
+            "rating": 4,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_4kj6fX": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_8.35.58_AM.jpg",
+            "content": "<p>„Podoba mi się! Lubię ten zapach. Naprawdę dobry.”</p>",
+            "author": "Aleksandra M.",
+            "date": "7 miesięcy temu",
+            "rating": 5,
+            "show_verified_badge": false,
+            "product": ""
+          }
+        },
+        "review_tqMtBr": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_8.35.58_AM_1.jpg",
+            "content": "<p>„Nie wiedziałem, czego się spodziewać, ale ten zapach naprawdę zrobił na mnie wrażenie. Pachnie bardzo świeżo i szczerze mówiąc, jest zbliżony do Aventusa. Dobrze się utrzymuje, a cena jest znacznie lepsza.”</p>",
+            "author": "Michał T.",
+            "date": "2 dni temu",
+            "rating": 4,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_6NhfqR": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/2026-07-02_16h58_13.png",
+            "content": "<p>„Jeden z moich ulubionych zapachów. Dotarł naprawdę szybko. Przepięknie pachnie.”</p>",
+            "author": "Aleks W.",
+            "date": "2 dni temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_Ncqqwr": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/2026-07-02_16h49_01.png",
+            "content": "<p>„Uwieeelbiam te perfumy!!! Każde, które dostałam, pachną obłędnie. Niektóre są moim zdaniem nawet lepsze od oryginału.”</p>",
+            "author": "Krystyna N.",
+            "date": "5 dni temu",
+            "rating": 4,
+            "show_verified_badge": false,
+            "product": ""
+          }
+        },
+        "review_cLVG6m": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_8.35.37_AM.jpg",
+            "content": "<p>„Początkowo martwiłem się niewielkim opóźnieniem dostawy. Ale gdy perfumy dotarły i zapach rozwinął się na skórze, byłem zachwycony. Po prostu rewelacja!”</p>",
+            "author": "Leon M.",
+            "date": "7 dni temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_MiEqgQ": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_8.35.55_AM_1.jpg",
+            "content": "<p>„Pachnie bardzo ładnie, ale nie utrzymuje się tak długo, jak powinien.”</p>",
+            "author": "Teresa M.",
+            "date": "2 miesiące temu",
+            "rating": 5,
+            "show_verified_badge": false,
+            "product": ""
+          }
+        },
+        "review_PnFHCt": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/Anastasiia_Komisarova.jpg",
+            "content": "<p>„Idealny i przepiękny 🥰🥰🥰”</p>",
+            "author": "Lidia A.",
+            "date": "2 miesiące temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_WhXwkM": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/Carolina_Maresca_3.png",
+            "content": "<p>„Pachnie bardzo dobrze, oczarował mnie.”</p>",
+            "author": "Kamila B.",
+            "date": "3 miesiące temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_RdhDtt": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/2026-07-02_16h34_24.png",
+            "content": "<p>„Produkt dotarł pięknie zapakowany. Flakon był cały, nic się nie wylało i wszystko było w dobrym stanie. Zapach jest idealny, bez żadnych nieprzyjemnych nut. Uwielbiam go, świetna jakość.”</p>",
+            "author": "Roksana S.",
+            "date": "5 miesięcy temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_daF6RY": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/Ana_Gandarez.jpg",
+            "content": "<p>„Przepięknie pachnące perfumy, bardzo trwałe zapachy i doskonała jakość.”</p>",
+            "author": "Kamila G.",
+            "date": "3 miesiące temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_QHhJrm": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/Celia_Sahki.jpg",
+            "content": "<p>„Pachnie dokładnie jak Luna Rossa Carbon, ale kosztuje znacznie mniej. Nie mogę uwierzyć, jak bardzo jest podobny.”</p>",
+            "author": "Robert D.",
+            "date": "4 miesiące temu",
+            "rating": 4,
+            "show_verified_badge": false,
+            "product": ""
+          }
+        },
+        "review_eMcJdh": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_8.33.40_AM.jpg",
+            "content": "<p>„To taki zapach, dzięki któremu czujesz się zadbany. Nie przytłacza, jest w sam raz. 👌”</p>",
+            "author": "Michał R.",
+            "date": "4 miesiące temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_emKJB3": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/Carolina_Maresca_2.png",
+            "content": "<p>„Od lat używam Creed Aventus, ale to najbardziej zbliżony odpowiednik, jaki udało mi się znaleźć — za ułamek ceny. Połączenie ananasa i wanilii jest idealnie odwzorowane.”</p>",
+            "author": "Karolina P.",
+            "date": "4 miesiące temu",
+            "rating": 4,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_X4Hcfj": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/beatricedcastle_2.jpg",
+            "content": "<p>„Produkt dotarł pięknie zapakowany. Flakon był cały, nic się nie wylało i wszystko było w dobrym stanie. Zapach jest idealny, bez żadnych nieprzyjemnych nut. Uwielbiam go, świetna jakość.”</p>",
+            "author": "Anna E.",
+            "date": "4 miesiące temu",
+            "rating": 4,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_X84Q97": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/2026-07-02_16h57_29.png",
+            "content": "<p>„Przepiękny zapach. Długo się utrzymuje. <br/>Słodki i ciepły. Sprawna, szybka dostawa. <br/>Kupię ponownie.”</p>",
+            "author": "Lucyna R.",
+            "date": "4 miesiące temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_gyeE94": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/Camila_Sena_Oliveira.jpg",
+            "content": "<p>„Ich produkty są dobrej jakości i mają bardzo przystępne ceny.”</p>",
+            "author": "Amelia G.",
+            "date": "5 miesięcy temu",
+            "rating": 4,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_mwKGPK": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_8.35.50_AM.jpg",
+            "content": "<p>„Świetne zapachy, świetne produkty, żadnych problemów.”</p>",
+            "author": "Aleks S.",
+            "date": "6 miesięcy temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_m4rmNM": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/WhatsApp_Image_2026-09-09_at_8.35.36_AM_1.jpg",
+            "content": "<p>„Od obsługi po sam produkt — wszystko było rewelacyjne. Z przyjemnością kupię ponownie.”</p>",
+            "author": "Bartosz M.",
+            "date": "5 miesięcy temu",
+            "rating": 5,
+            "show_verified_badge": false,
+            "product": ""
+          }
+        },
+        "review_PmQwAN": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/Daria_Kononenko_3.jpg",
+            "content": "<p>„O rany, uwielbiam! Wow! Dokładnie jak oryginał, a zapach utrzymuje się cały dzień!❤️‍🔥❤️‍🔥”</p>",
+            "author": "Justyna T.",
+            "date": "4 miesiące temu",
+            "rating": 4,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_r7pVPx": {
+          "type": "review",
+          "settings": {
+            "review_image": "shopify://shop_images/Claudia_Martins_4.png",
+            "content": "<p>„Zapach tych perfum jest niezwykle bogaty, a flakon i jego design są przepiękne. Z przyjemnością sięgnę po nie ponownie.”</p>",
+            "author": "Eliza J.",
+            "date": "7 miesięcy temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_tWx6UG": {
+          "type": "review",
+          "settings": {
+            "content": "<p>„Świetny produkt, pachnie fantastycznie. Ludzie ciągle pytają mnie, czym pachnę i jakich perfum używam.”</p>",
+            "author": "Dariusz R.",
+            "date": "7 miesięcy temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_rrRwiW": {
+          "type": "review",
+          "settings": {
+            "content": "<p>„Świetna marka i świetne produkty!”</p>",
+            "author": "Julia B.",
+            "date": "4 miesiące temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_rbcGYz": {
+          "type": "review",
+          "settings": {
+            "content": "<p>„Bardzo dobra marka, uwielbiam opakowanie i zapach.”</p>",
+            "author": "Róża B.",
+            "date": "7 miesięcy temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_A3Nn4G": {
+          "type": "review",
+          "settings": {
+            "content": "<p>„Jestem bardzo zadowolona z perfum tej marki. Pachną równie pięknie jak oryginał, a kosztują mniej. Na pewno kupię ponownie.”</p>",
+            "author": "Aniela",
+            "date": "8 miesięcy temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        },
+        "review_KicLzb": {
+          "type": "review",
+          "settings": {
+            "content": "<p>„Wypróbowałam próbki ich zapachów o pojemności 7,5 ml i ku mojemu zaskoczeniu bardzo mi się spodobały. Złożyłam drugie zamówienie, tym razem na większe flakony. Muszę przyznać, że zamówienia dotarły na czas, a zapachy są dokładnie takie, jakie lubię!”</p>",
+            "author": "Laura E.",
+            "date": "8 miesięcy temu",
+            "rating": 5,
+            "show_verified_badge": true,
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "review_WVTMe7",
+        "review_gRwz97",
+        "review_K8wphY",
+        "review_MrtGc3",
+        "review_7GD7xg",
+        "review_4kj6fX",
+        "review_tqMtBr",
+        "review_6NhfqR",
+        "review_Ncqqwr",
+        "review_cLVG6m",
+        "review_MiEqgQ",
+        "review_PnFHCt",
+        "review_WhXwkM",
+        "review_RdhDtt",
+        "review_daF6RY",
+        "review_QHhJrm",
+        "review_eMcJdh",
+        "review_emKJB3",
+        "review_X4Hcfj",
+        "review_X84Q97",
+        "review_gyeE94",
+        "review_mwKGPK",
+        "review_m4rmNM",
+        "review_PmQwAN",
+        "review_r7pVPx",
+        "review_tWx6UG",
+        "review_rrRwiW",
+        "review_rbcGYz",
+        "review_A3Nn4G",
+        "review_KicLzb"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "heading": "Uwielbiane przez ponad 10 000 miłośników zapachów",
+        "review_text": "4,7/5 na podstawie ponad 10 400 opinii",
+        "rating_value": "",
+        "verified_text": "Zweryfikowany zakup",
+        "layout": "grid",
+        "initial_count": 6,
+        "columns_desktop": "2",
+        "columns_mobile": "1",
+        "button_text": "Zobacz więcej opinii",
+        "loading_text": "Ładowanie opinii...",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "floating-atc": {
+      "type": "floating-atc",
+      "settings": {}
+    },
+    "pdp_scent_notes": {
+      "type": "pdp-scent-notes",
+      "settings": {
+        "color_scheme": "scheme-4",
+        "heading": "Nuty zapachowe",
+        "label_top": "",
+        "label_heart": "",
+        "label_base": "",
+        "fallback_description": true,
+        "show_attributes": true,
+        "intensity_light": "Lekki",
+        "intensity_medium": "Średni",
+        "intensity_strong": "Mocny",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "main",
+    "fmx_product_rail",
+    "fmx_faq",
+    "pdp_scent_notes",
+    "fmx_stacks_up",
+    "fmx_image_and_text",
+    "fmx_reviews",
+    "floating-atc"
+  ]
+}
