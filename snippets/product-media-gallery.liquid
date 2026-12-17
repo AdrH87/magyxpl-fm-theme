@@ -8,7 +8,7 @@
   Editorial product page (1:1 FM pass, 30.10.2026): FM's gallery, i.e. the product image only (no marketing slides)
   plus FM's "~95% scent match" tag; the classic callers keep their marketing images.
   Exception: product.tsr-fm-utique-shower-gel adds its own shower gel marketing images (see extra_images)
-  and is a slider at every width, with a "1 / 3" counter and thumbnails under the image (see gel_slider).
+  and is a slider at every width, with arrows, a "1 / 3" counter and thumbnails under the image (see gel_slider).
 {% endcomment %}
 {% if product == blank %}
   {% assign product = product_param %}
@@ -401,7 +401,21 @@
           }
         });
 
-        mainSwiper = new Swiper('#productSwiper-{{ gid }}', editorial ? {
+        mainSwiper = new Swiper('#productSwiper-{{ gid }}', gelSlider ? {
+          slidesPerView: 1,
+          spaceBetween: 0,
+          observer: true,
+          observeParents: true,
+          navigation: {
+            prevEl: '#productSwiperPrev-{{ gid }}',
+            nextEl: '#productSwiperNext-{{ gid }}'
+          },
+          a11y: {
+            prevSlideMessage: {{ 'general.slider.previous_slide' | t | json }},
+            nextSlideMessage: {{ 'general.slider.next_slide' | t | json }}
+          },
+          thumbs: { swiper: thumbsSwiper }
+        } : editorial ? {
           slidesPerView: 1,
           spaceBetween: 0,
           observer: true,
