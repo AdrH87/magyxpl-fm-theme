@@ -43,7 +43,8 @@
 </div>
 {%- endif -%}
 
-{% assign bundle_collection = collections['bestsellers'] %}
+{% comment %} Fixed-price bundles offer only the 20% perfumes {% endcomment %}
+{% assign bundle_collection = collections['perfumes-20'] %}
 {% assign product_count = product.metafields.custom.choose_your_fragrances_options %}
 {% assign dropdown_ml = product.metafields.custom.select_bundle_dropdown_ml | default: "50" %}
 {% assign bundle_ml = dropdown_ml | append: "ml" %}
@@ -192,7 +193,7 @@
         {% endif %}
       ],
       availableProducts: [
-        {% for bundle_product in bundle_collection.products %}
+        {% paginate bundle_collection.products by 250 %}{% for bundle_product in bundle_collection.products %}
           {% liquid
             assign bundle_variant = nil
             for variant in bundle_product.variants
@@ -235,7 +236,7 @@
               }
             }
           },
-        {% endfor %}
+        {% endfor %}{% endpaginate %}
       ],
       addProduct(product) {
         if (this.selectedProducts.length >= {{ product_count }}) return;

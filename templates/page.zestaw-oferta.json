@@ -95,7 +95,7 @@
         "gift_1"
       ],
       "settings": {
-        "collection": "top-sellers",
+        "collection": "perfumes-all",
         "variant_ml": "50",
         "max_products": 120,
         "rating_text": "[rating]/5 · [count] opinii klientów",
