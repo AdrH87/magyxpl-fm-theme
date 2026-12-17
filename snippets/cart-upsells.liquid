@@ -4,6 +4,7 @@
   Cards use the shared card contract (pm-card pm-card--row) plus pm-cart-upsell hooks styled in assets/pm-cart.css.
   Products already in the cart and sold-out products are skipped; at most 3 rows render (was a 2-up slider of 6).
   Titles keep the polish-store-text rendering.
+  "Inspired by" line under the title: same markup and source (custom.inspired_by) as snippets/product-card.liquid.
 
   Usage:
   {% render 'cart-upsells' %}
@@ -67,6 +68,13 @@
               <a href="{{ product.url }}" class="pm-card__title pm-cart-upsell__title">
                 {%- render 'polish-store-text', text: product.title -%}
               </a>
+              {%- assign upsell_inspired = product.metafields.custom.inspired_by.value -%}
+              {%- if upsell_inspired != blank and upsell_inspired.name != blank -%}
+                <p class="pm-card__meta pm-dmeta">
+                  {%- render 'pm-designer-thumb', product: product -%}
+                  <span class="pm-dmeta__text">{{ 'premium.card.inspired_by' | t: name: upsell_inspired.name }}</span>
+                </p>
+              {%- endif -%}
               <span class="pm-card__price pm-cart-upsell__price" data-pm-upsell-price>{{ upsell_variant.price | money }}</span>
               {%- if product.has_only_default_variant -%}
                 <input type="hidden" name="id" value="{{ upsell_variant.id }}">
