@@ -166,3 +166,25 @@
 @media screen and (min-width: 990px) {
   .premium .ph-benefits__grid { gap: 28px 24px; }
 }
+
+/* Product gallery on the shower gel template (snippets/product-media-gallery.liquid, gel_slider):
+   one large image, then the "1 / 3" counter and a row of thumbnails. Overrides the pm-pdp.css stack. */
+.premium .pm-pdp .pm-gallery.pm-gallery--slider,
+.premium .pm-pdp .pm-gallery.pm-gallery--slider:has(.pm-gallery__thumbs .productThumbnail) { display: block; padding-right: 0; }
+.premium .pm-pdp .pm-gallery--slider .pm-gallery__row > .swiper { overflow: hidden; }
+.premium .pm-pdp .pm-gallery.pm-gallery--slider .swiper-wrapper { display: flex; gap: 0; width: 100%; height: auto; }
+.premium .pm-pdp .pm-gallery--slider .pm-gallery__row .swiper-slide { flex: 0 0 100%; }
+.premium .pm-pdp .pm-gallery--slider .pm-gallery__side { display: block; padding: 12px 16px 0; }
+.premium .pm-pdp .pm-gallery--slider .pm-gallery__side[hidden] { display: none; }
+.premium .pm-pdp .pm-gallery--slider .pm-gallery__count {
+  margin: 0 0 20px;
+  color: var(--pm-muted, #707070);
+  font-size: 13px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+.premium .pm-pdp .pm-gallery--slider .pm-gallery__thumbs { position: relative; inset: auto; overflow: hidden; }
+.premium .pm-pdp .pm-gallery--slider .pm-gallery__thumbs .productThumbnail { width: 78px; height: 78px; margin: 0 12px 0 0; }
+@media screen and (min-width: 990px) {
+  .premium .pm-pdp .pm-gallery--slider .pm-gallery__side { padding: 12px 0 0; }
+}
