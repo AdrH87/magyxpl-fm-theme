@@ -177,6 +177,14 @@
     "home_tabs_best": {
       "type": "home-tabs",
       "blocks": {
+        "collection_M3bVTt": {
+          "type": "collection",
+          "settings": {
+            "tab_title": "30% EDP Intense",
+            "collection": "intense-1",
+            "button_text": "ZOBACZ"
+          }
+        },
         "collection_bestsellers": {
           "type": "collection",
           "settings": {
@@ -203,6 +211,7 @@
         }
       },
       "block_order": [
+        "collection_M3bVTt",
         "collection_bestsellers",
         "collection_utique",
         "collection_new"
