@@ -580,23 +580,29 @@
   color: var(--pm-muted);
 }
 
+/* Size badge stays inside its own swatch and wraps to 2 lines when needed (17.12.2026) */
 .premium .pm-size__flag {
   position: absolute;
   top: -9px;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 3px;
+  right: 3px;
+  width: fit-content;
+  margin: 0 auto;
   box-sizing: border-box;
-  padding: 3px 6px;
+  padding: 2px;
   border: 1px solid var(--pm-ink);
   border-radius: 2px;
   background: var(--pm-ink);
   color: var(--pm-white);
-  font-size: var(--pm-fs-badge);
-  line-height: 12px;
+  font-size: 8.5px;
+  line-height: 11px;
   font-weight: 500;
-  letter-spacing: 0.125em;
+  text-align: center;
   text-transform: uppercase;
-  white-space: nowrap;
+}
+
+.premium .pm-sizes:has(.pm-size__flag) .pm-size {
+  padding-top: 22px;
 }
 
 @media (min-width: 990px) {
