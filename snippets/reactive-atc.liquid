@@ -128,6 +128,60 @@
 {% endif %}
 
 {% if product.available %}
+{% comment %}
+  Concentration swatch (20% <-> 30% Intense), same as snippets/fmx-variant-selector.liquid on the Intense pages:
+  not a variant, custom.concentration_pair points at the twin product. The twin link keeps the chosen size (#cp-<ml>).
+{% endcomment %}
+{%- assign cp_pair = product.metafields.custom.concentration_pair.value -%}
+{%- if cp_pair != blank and cp_pair.available and product.available -%}
+  {%- assign cp_self_intense = false -%}
+  {%- if product.tags contains 'Intense' -%}{%- assign cp_self_intense = true -%}{%- endif -%}
+  <div class="flex justify-between items-center mb-3 !mt-6">
+    <h2 class="m-0 text-sm md:text-base font-semibold">Wybierz stężenie:</h2>
+  </div>
+  <div class="flex gap-3" id="concentration-swatch" role="group" aria-label="Wybierz stężenie">
+    {%- for cp_side in (1..2) -%}
+      {%- liquid
+        assign cp_is_current = false
+        assign cp_is_intense = false
+        assign cp_product = cp_pair
+        if cp_side == 2
+          assign cp_is_intense = true
+        endif
+        if cp_is_intense == cp_self_intense
+          assign cp_product = product
+          assign cp_is_current = true
+        endif
+      -%}
+      {%- capture cp_inner -%}
+        {%- if cp_product.featured_image -%}
+          {{ cp_product.featured_image | image_url: width: 120 | image_tag: width: 44, height: 44, loading: 'lazy', alt: '', style: 'width:44px;height:44px;object-fit:cover;border-radius:8px;flex:none;' }}
+        {%- endif -%}
+        <span class="text-base font-semibold">{% if cp_is_intense %}30% Intense{% else %}20%{% endif %}</span>
+      {%- endcapture -%}
+      {%- if cp_is_current -%}
+        <div class="flex-grow flex items-center justify-center gap-2 rounded-lg px-2 py-2 bg-white border-2 border-solid border-black" aria-current="true">{{ cp_inner }}</div>
+      {%- else -%}
+        <a href="{{ cp_product.url }}" class="flex-grow flex items-center justify-center gap-2 rounded-lg px-2 py-2 bg-white border-2 border-solid mgx-border cursor-pointer" style="text-decoration:none;color:inherit;"
+          onclick="var s=document.querySelector('#variant-selector .border-black[data-variant-title], #variant-selector .border-black[data-value]'),ml=s?((s.dataset.variantTitle||s.dataset.value||'').match(/(\d+)\s*ml/i)||[])[1]:'';if(ml){event.preventDefault();location.href=this.href.split('#')[0]+'#cp-'+ml;}">{{ cp_inner }}</a>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+  {%- comment -%} Arriving from the twin's swatch (#cp-50): pick that size. Only these links carry #cp-, so ad links keep the default size. {%- endcomment -%}
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var m = location.hash.match(/^#cp-(\d+)$/);
+      if (!m) return;
+      var bs = document.querySelectorAll('#variant-selector .variant-button, #variant-selector .option-button');
+      for (var i = 0; i < bs.length; i++) {
+        var ml = ((bs[i].dataset.variantTitle || bs[i].dataset.value || '').match(/(\d+)\s*ml/i) || [])[1];
+        if (ml === m[1]) { if (!bs[i].classList.contains('border-black')) bs[i].click(); break; }
+      }
+      history.replaceState(null, '', location.pathname + location.search);
+    });
+  </script>
+{%- endif -%}
+
 {% comment %} Add to cart form {% endcomment %}
 <product-form
   id="atc_scroll_target"

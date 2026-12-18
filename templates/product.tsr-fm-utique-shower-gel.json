@@ -23,6 +23,12 @@
           "type": "title",
           "settings": {}
         },
+        "ph_badges_gel": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'ph-badges', icon_1: 'flame', chip_1: 'Z feromonami', icon_2: 'layers', chip_2: 'Pasuje do perfum UTIQUE', icon_3: 'drop', chip_3: 'Biohydration Plus™', icon_4: 'sparkle', chip_4: 'Aksamitna piana, gładka skóra', icon_5: 'leaf', chip_5: 'Wegański', layout: 'list' %}"
+          }
+        },
         "inspired_by_gel": {
           "type": "inspired_by",
           "settings": {
@@ -34,9 +40,9 @@
         "selling_points_gel": {
           "type": "selling_points",
           "settings": {
-            "benefit_1": "Formuła Biohydration Plus™ pielęgnuje i nawilża skórę",
-            "benefit_2": "Aksamitna piana oczyszcza delikatnie i nie wysusza skóry",
-            "benefit_3": "Uwodzicielski zapach, który zostaje na skórze"
+            "benefit_1": "",
+            "benefit_2": "",
+            "benefit_3": ""
           }
         },
         "scent_description_gel": {
@@ -48,7 +54,7 @@
         "buy_box_gel": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{% if product.available %}\n  {% render 'quantity-breaker-shower-gel', gel_collection: 'zele-pod-prysznic' %}\n{% else %}\n  {% render 'reactive-atc' %}\n{% endif %}"
+            "custom_liquid": "{% if product.available %}\n  {% render 'quantity-breaker-shower-gel', gel_collection: 'zele-pod-prysznic', show_bundles: false %}\n{% else %}\n  {% render 'reactive-atc' %}\n{% endif %}"
           }
         },
         "collapsible_tab_FAAFhb": {
@@ -74,6 +80,7 @@
         "custom_rating_text_ehyqmQ",
         "title_DkyBTh",
         "inspired_by_gel",
+        "ph_badges_gel",
         "selling_points_gel",
         "scent_description_gel",
         "buy_box_gel",
@@ -99,141 +106,175 @@
         "hide_variants": true,
         "enable_video_looping": false,
         "padding_top": 0,
-        "padding_bottom": 8,
+        "padding_bottom": 56,
         "product_info_padding": 5
       }
     },
-    "new_scents_rail": {
-      "type": "you-may-like",
-      "custom_css": [
-        "@media screen and (min-width: 990px) {.pm-ymal__head, .pm-ymal__swiper {box-sizing: border-box; width: calc(100% - 80px); max-width: 1268px; margin-left: auto; margin-right: auto; padding: 0; } .pm-ymal__slide {padding: 0 8px; } .swiper-button-prev, .swiper-button-next {top: calc(min(1268px, 100vw - 80px) / 8); }}"
-      ],
-      "settings": {
-        "color_scheme": "scheme-1",
-        "background_color": "#ffffff",
-        "title": "Odkryj nasze nowe zapachy",
-        "description": "",
-        "collection": "neue-angesagte-dufte",
-        "products_count": 10,
-        "button_text": "Zobacz wszystkie",
-        "button_link": "shopify://collections/neue-angesagte-dufte",
-        "padding_top": 8,
-        "padding_bottom": 8
-      }
-    },
-    "faq_gel": {
-      "type": "faq-section",
+    "ph_benefits": {
+      "type": "ph-benefits",
       "blocks": {
-        "collapsible_row_1": {
-          "type": "collapsible_row",
+        "ph_benefit_1": {
+          "type": "benefit",
           "settings": {
-            "heading": "Co wyróżnia żel pod prysznic UTIQUE?",
-            "icon": "none",
-            "row_content": "<p>Żel pod prysznic UTIQUE zmienia codzienną kąpiel w fascynujący rytuał, który rozpieszcza zmysły. Innowacyjne składniki poprawiają kondycję skóry i sprawiają, że staje się jedwabiście gładka, otulona uwodzicielską kompozycją zapachową o kojącym działaniu.</p><p>Efekt? Pełne odprężenie. Podaruj sobie chwilę niezapomnianej przyjemności z luksusowym żelem pod prysznic UTIQUE.</p>",
-            "page": ""
+            "icon": "flame",
+            "title": "Z feromonami",
+            "text": "Feromony w formule nadają zapachowi dodatkowy wymiar."
           }
         },
-        "collapsible_row_2": {
-          "type": "collapsible_row",
+        "ph_benefit_2": {
+          "type": "benefit",
           "settings": {
-            "heading": "Czym jest Biohydration Plus™?",
-            "icon": "none",
-            "row_content": "<p>Biohydration Plus™ to innowacyjny, starannie dobrany kompleks składników. Pomaga poprawić kondycję skóry i daje przyjemne uczucie nawilżenia.</p><p>Formuła delikatnie oczyszcza i nie wysusza skóry, dzięki czemu po każdym prysznicu jest ona miękka i jedwabiście gładka.</p>",
-            "page": ""
+            "icon": "layers",
+            "title": "Ten sam zapach co perfumy",
+            "text": "Ta sama kompozycja zapachowa co w perfumach UTIQUE."
           }
         },
-        "collapsible_row_3": {
-          "type": "collapsible_row",
+        "ph_benefit_3": {
+          "type": "benefit",
           "settings": {
-            "heading": "Czy mogę używać go razem z perfumami?",
-            "icon": "none",
-            "row_content": "<p>Tak! Żel pod prysznic UTIQUE powstał na bazie tych samych wyrafinowanych kompozycji zapachowych co perfumy UTIQUE. Zacznij od żelu, a potem nałóż perfumy. Takie łączenie warstw wzmacnia zapach i przedłuża jego trwałość w ciągu dnia.</p>",
-            "page": ""
+            "icon": "drop",
+            "title": "Biohydration Plus™",
+            "text": "Delikatnie oczyszcza i nie wysusza skóry."
           }
         },
-        "collapsible_row_4": {
-          "type": "collapsible_row",
+        "ph_benefit_4": {
+          "type": "benefit",
           "settings": {
-            "heading": "Jak długo zapach utrzymuje się po prysznicu?",
-            "icon": "none",
-            "row_content": "<p>Żel pozostawia na skórze fascynujący, relaksujący zapach. To, jak długo się utrzymuje, zależy od rodzaju skóry i ilości użytego żelu. Aby uzyskać najlepszy efekt, delikatnie osusz skórę i dopełnij całość ulubionymi perfumami.</p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_5": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Czy Wasze żele pod prysznic są wegańskie i nietestowane na zwierzętach?",
-            "icon": "none",
-            "row_content": "<p>Tak. Nasze żele pod prysznic są <strong>wegańskie</strong> i <strong>nietestowane na zwierzętach</strong>.</p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_6": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Czy mogę zwrócić żel, jeśli zapach mi nie odpowiada?",
-            "icon": "none",
-            "row_content": "<p>Tak. Wypróbuj przez 60 dni, bez ryzyka. Jeśli produkt nie spełni Twoich oczekiwań, zwrócimy Ci pełną kwotę.</p>",
-            "page": ""
-          }
-        },
-        "collapsible_row_7": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "Jak długo trwa dostawa?",
-            "icon": "none",
-            "row_content": "<p>Dostawa w 48 godzin na terenie Polski. Bezpieczna wysyłka z InPost.</p>",
-            "page": ""
+            "icon": "leaf",
+            "title": "Wegańska formuła",
+            "text": "Wegański i nietestowany na zwierzętach."
           }
         }
       },
       "block_order": [
-        "collapsible_row_1",
-        "collapsible_row_2",
-        "collapsible_row_3",
-        "collapsible_row_4",
-        "collapsible_row_5",
-        "collapsible_row_6",
-        "collapsible_row_7"
+        "ph_benefit_1",
+        "ph_benefit_2",
+        "ph_benefit_3",
+        "ph_benefit_4"
       ],
       "settings": {
-        "caption": "",
-        "heading": "Najczęściej zadawane pytania",
-        "heading_size": "h1",
-        "heading_alignment": "center",
-        "closing_text": "",
-        "layout": "row",
-        "container_color_scheme": "scheme-1",
-        "color_scheme": "scheme-1",
-        "open_first_collapsible_row": false,
-        "image_ratio": "adapt",
-        "desktop_layout": "image_second",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "eyebrow": "Żel pod prysznic z feromonami",
+        "heading_1": "Feromony w formule.",
+        "heading_2": "Stworzony, by zwracać uwagę.",
+        "text": "",
+        "image": "shopify://shop_images/utique-pheromone-mood-1_47b3284e-b72a-4a0b-aebf-6b10d4e7db2a.png",
+        "badge_top": "Zawiera",
+        "badge_main": "Feromony",
+        "badge_bottom": "w formule",
+        "padding_top": 96,
+        "padding_bottom": 96
       }
     },
-    "scent_notes_gel": {
-      "type": "pdp-scent-notes",
-      "disabled": true,
+    "ph_duo": {
+      "type": "ph-duo",
+      "blocks": {
+        "ph_item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "sparkle",
+            "text": "Aksamitna piana"
+          }
+        },
+        "ph_item_2": {
+          "type": "item",
+          "settings": {
+            "icon": "drop",
+            "text": "Nie wysusza skóry"
+          }
+        },
+        "ph_item_3": {
+          "type": "item",
+          "settings": {
+            "icon": "leaf",
+            "text": "Wegański i nietestowany na zwierzętach"
+          }
+        },
+        "ph_step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Spień.",
+            "text": "Wmasuj niewielką ilość w mokrą skórę."
+          }
+        },
+        "ph_step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Spłucz i osusz.",
+            "text": "Nie pocieraj ręcznikiem, a zapach zostanie na skórze."
+          }
+        },
+        "ph_step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Dopełnij perfumami.",
+            "text": "Ten sam zapach w formie perfum."
+          }
+        }
+      },
+      "block_order": [
+        "ph_item_1",
+        "ph_item_2",
+        "ph_item_3",
+        "ph_step_1",
+        "ph_step_2",
+        "ph_step_3"
+      ],
       "settings": {
-        "color_scheme": "scheme-4",
-        "heading": "Nuty zapachowe",
-        "label_top": "",
-        "label_heart": "",
-        "label_base": "",
-        "fallback_description": true,
-        "show_attributes": true,
-        "intensity_light": "Lekki",
-        "intensity_medium": "Średni",
-        "intensity_strong": "Mocny",
-        "padding_top": 80,
-        "padding_bottom": 80
+        "background": "white",
+        "media_right": false,
+        "eyebrow": "Przyjemność pod prysznicem",
+        "heading_1": "Aksamitna piana.",
+        "heading_2": "Jedwabista skóra.",
+        "text": "",
+        "image": "shopify://shop_images/utique-lather-1_40508a58-94e3-4512-a18f-34051c84fa35.png",
+        "use_product_image": true,
+        "steps_title": "Jak stosować",
+        "padding_top": 96,
+        "padding_bottom": 96
+      }
+    },
+    "ph_layering": {
+      "type": "ph-layering",
+      "settings": {
+        "background": "cream",
+        "eyebrow": "Warstwowanie zapachu",
+        "heading_1": "Najpierw żel, potem perfumy.",
+        "heading_2": "",
+        "heading_3": "Zapach utrzymuje się dłużej.",
+        "text": "<p>Żel pod prysznic ma tę samą kompozycję zapachową co perfumy UTIQUE. Zacznij pod prysznicem i dopełnij perfumami, a zbudujesz zapach w dwóch warstwach, który utrzyma się dłużej w ciągu dnia.</p>",
+        "use_product_image": true,
+        "eq_a": "Żel",
+        "eq_b": "Perfumy",
+        "eq_result": "Zapach w dwóch warstwach",
+        "timeline_enable": true,
+        "timeline_title": "Jak warstwy budują zapach",
+        "bar_1_label": "Same perfumy",
+        "bar_1_note": "Słabnie w ciągu dnia",
+        "bar_1_value": 50,
+        "bar_2_label": "Żel + perfumy",
+        "bar_2_note": "Wzmocniony i trwalszy",
+        "bar_2_value": 90,
+        "axis": "Rano, Południe, Popołudnie, Wieczór",
+        "footnote": "Ilustracja poglądowa. Trwałość zapachu zależy od rodzaju skóry i ilości produktu.",
+        "button_label": "Znajdź perfumy",
+        "button_link": "shopify://collections/all",
+        "padding_top": 96,
+        "padding_bottom": 96
       }
     },
     "stacks_up_gel": {
       "type": "stacks-up",
       "blocks": {
+        "ph_stack_1": {
+          "type": "stack",
+          "settings": {
+            "stack_heading": "Z feromonami",
+            "stack_subheading": "Feromony w formule",
+            "our_stack": "",
+            "other_brands": "",
+            "dupes_mark": "no"
+          }
+        },
         "stack_biohydration": {
           "type": "stack",
           "settings": {
@@ -306,6 +347,7 @@
         }
       },
       "block_order": [
+        "ph_stack_1",
         "stack_biohydration",
         "stack_foam",
         "stack_cleansing",
@@ -326,66 +368,16 @@
         "dupes_label": "Inne alternatywy",
         "ours_title": "MagyX Perfume",
         "others_title": "Drogie marki luksusowe",
-        "btn_text": "Zobacz bestsellery",
-        "btn_url": "shopify://collections/bestsellers",
+        "btn_text": "",
+        "btn_url": "",
         "button_url": "#atc_scroll_target",
         "proof_1": "Dostawa w 48 godzin",
         "proof_2": "Ponad 10 000 zadowolonych klientów",
         "yes_label": "Tak",
         "no_label": "Nie",
         "partial_label": "Częściowo",
-        "padding_top": 80,
-        "padding_bottom": 80
-      }
-    },
-    "image_and_text_gel": {
-      "type": "image-and-text",
-      "blocks": {
-        "heading_C4wDpL": {
-          "type": "heading",
-          "settings": {
-            "content": "Produkcja w UE. Bez szkodliwej chemii.",
-            "heading_type": "h2",
-            "font_size": 30,
-            "mobile_font_size": 22,
-            "text_color": "#000000"
-          }
-        },
-        "text_EadgxE": {
-          "type": "text",
-          "settings": {
-            "content": "<p>Produkowane w zakładach na terenie UE, ze składników i według receptur zgodnych z wymogami IFRA.</p><ul><li>Bez ftalanów</li><li>Bez parabenów</li><li>Wegańskie</li><li>Nietestowane na zwierzętach</li><li>Z certyfikatem IFRA</li><li>Opracowane zgodnie z normami UE</li><li>Bez znanych substancji zaburzających gospodarkę hormonalną</li></ul><p>Tworzymy żele pod prysznic zgodnie z rygorystycznymi europejskimi normami kosmetycznymi</p>",
-            "mobile_content": "",
-            "font_size": 16,
-            "text_color": "#000000"
-          }
-        }
-      },
-      "block_order": [
-        "heading_C4wDpL",
-        "text_EadgxE"
-      ],
-      "disabled": true,
-      "settings": {
-        "color_scheme": "scheme-1",
-        "background_color": "#ffffff",
-        "image": "shopify://shop_images/PRODUCTION.webp",
-        "video": "shopify://files/videos/MAGYX-SITE02.mp4",
-        "rounded_image": true,
-        "eyebrow": "Bez szkodliwej chemii",
-        "layout": "split",
-        "image_placement": "1",
-        "mobile_image_placement": "under_heading",
-        "button_text": "",
-        "button_url": "",
-        "columns_gap": 40,
-        "rows_gap": 20,
-        "content_alignment": "center",
-        "blocks_gap": 24,
-        "padding_top": 72,
-        "padding_bottom": 72,
-        "mobile_padding_top": 40,
-        "mobile_padding_bottom": 40
+        "padding_top": 96,
+        "padding_bottom": 96
       }
     },
     "massive_review_hBB37C": {
@@ -1262,7 +1254,7 @@
       ],
       "name": "Massive Review",
       "settings": {
-        "color_scheme": "",
+        "color_scheme": "scheme-5",
         "background_color": "#ffffff",
         "heading": "Opinie klientów",
         "review_text": "4,7/5 na podstawie ponad 10 400 opinii",
@@ -1274,25 +1266,239 @@
         "button_text": "Zobacz więcej opinii",
         "loading_text": "Ładowanie opinii...",
         "button_link": "",
+        "padding_top": 96,
+        "padding_bottom": 96
+      }
+    },
+    "faq_gel": {
+      "type": "faq-section",
+      "blocks": {
+        "ph_faq_1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Co oznacza „z feromonami”?",
+            "icon": "none",
+            "row_content": "<p>Formuła zawiera feromony, które są częścią doznań zapachowych. Żelu używasz tak jak zwykle, a zapach zostaje z Tobą po wyjściu spod prysznica.</p>",
+            "page": ""
+          }
+        },
+        "ph_faq_2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Czy inni zauważą różnicę?",
+            "icon": "none",
+            "row_content": "<p>Pierwsze, co zwraca uwagę, to zapach. Każdy odbiera go inaczej, dlatego nie obiecujemy żadnego konkretnego efektu. Jeśli chcesz, by zapach utrzymał się dłużej, dopełnij go perfumami UTIQUE o tym samym zapachu.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Co wyróżnia żel pod prysznic UTIQUE?",
+            "icon": "none",
+            "row_content": "<p>Żel pod prysznic UTIQUE zmienia codzienną kąpiel w fascynujący rytuał, który rozpieszcza zmysły. Innowacyjne składniki poprawiają kondycję skóry i sprawiają, że staje się jedwabiście gładka, otulona uwodzicielską kompozycją zapachową o kojącym działaniu.</p><p>Efekt? Pełne odprężenie. Podaruj sobie chwilę niezapomnianej przyjemności z luksusowym żelem pod prysznic UTIQUE.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Czym jest Biohydration Plus™?",
+            "icon": "none",
+            "row_content": "<p>Biohydration Plus™ to innowacyjny, starannie dobrany kompleks składników. Pomaga poprawić kondycję skóry i daje przyjemne uczucie nawilżenia.</p><p>Formuła delikatnie oczyszcza i nie wysusza skóry, dzięki czemu po każdym prysznicu jest ona miękka i jedwabiście gładka.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Czy mogę używać go razem z perfumami?",
+            "icon": "none",
+            "row_content": "<p>Tak! Żel pod prysznic UTIQUE powstał na bazie tych samych wyrafinowanych kompozycji zapachowych co perfumy UTIQUE. Zacznij od żelu, a potem nałóż perfumy. Takie łączenie warstw wzmacnia zapach i przedłuża jego trwałość w ciągu dnia.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Jak długo zapach utrzymuje się po prysznicu?",
+            "icon": "none",
+            "row_content": "<p>Żel pozostawia na skórze fascynujący, relaksujący zapach. To, jak długo się utrzymuje, zależy od rodzaju skóry i ilości użytego żelu. Aby uzyskać najlepszy efekt, delikatnie osusz skórę i dopełnij całość ulubionymi perfumami.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Czy Wasze żele pod prysznic są wegańskie i nietestowane na zwierzętach?",
+            "icon": "none",
+            "row_content": "<p>Tak. Nasze żele pod prysznic są <strong>wegańskie</strong> i <strong>nietestowane na zwierzętach</strong>.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Czy mogę zwrócić żel, jeśli zapach mi nie odpowiada?",
+            "icon": "none",
+            "row_content": "<p>Tak. Wypróbuj przez 60 dni, bez ryzyka. Jeśli produkt nie spełni Twoich oczekiwań, zwrócimy Ci pełną kwotę.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Jak długo trwa dostawa?",
+            "icon": "none",
+            "row_content": "<p>Dostawa w 48 godzin na terenie Polski. Bezpieczna wysyłka z InPost.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "ph_faq_1",
+        "ph_faq_2",
+        "collapsible_row_1",
+        "collapsible_row_2",
+        "collapsible_row_3",
+        "collapsible_row_4",
+        "collapsible_row_5",
+        "collapsible_row_6",
+        "collapsible_row_7"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Najczęściej zadawane pytania",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "closing_text": "",
+        "layout": "row",
+        "container_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 80
+      }
+    },
+    "new_scents_rail": {
+      "type": "you-may-like",
+      "custom_css": [
+        "@media screen and (min-width: 990px) {.pm-ymal__head, .pm-ymal__swiper {box-sizing: border-box; width: calc(100% - 80px); max-width: 1268px; margin-left: auto; margin-right: auto; padding: 0; } .pm-ymal__slide {padding: 0 8px; } .swiper-button-prev, .swiper-button-next {top: calc(min(1268px, 100vw - 80px) / 8); }}"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "background_color": "#ffffff",
+        "title": "Odkryj nasze nowe zapachy",
+        "description": "",
+        "collection": "neue-angesagte-dufte",
+        "products_count": 10,
+        "button_text": "Zobacz wszystkie",
+        "button_link": "shopify://collections/neue-angesagte-dufte",
+        "padding_top": 16,
+        "padding_bottom": 80
+      },
+      "disabled": true
+    },
+    "scent_notes_gel": {
+      "type": "pdp-scent-notes",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-4",
+        "heading": "Nuty zapachowe",
+        "label_top": "",
+        "label_heart": "",
+        "label_base": "",
+        "fallback_description": true,
+        "show_attributes": true,
+        "intensity_light": "Lekki",
+        "intensity_medium": "Średni",
+        "intensity_strong": "Mocny",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "image_and_text_gel": {
+      "type": "image-and-text",
+      "blocks": {
+        "heading_C4wDpL": {
+          "type": "heading",
+          "settings": {
+            "content": "Produkcja w UE. Bez szkodliwej chemii.",
+            "heading_type": "h2",
+            "font_size": 30,
+            "mobile_font_size": 22,
+            "text_color": "#000000"
+          }
+        },
+        "text_EadgxE": {
+          "type": "text",
+          "settings": {
+            "content": "<p>Produkowane w zakładach na terenie UE, ze składników i według receptur zgodnych z wymogami IFRA.</p><ul><li>Bez ftalanów</li><li>Bez parabenów</li><li>Wegańskie</li><li>Nietestowane na zwierzętach</li><li>Z certyfikatem IFRA</li><li>Opracowane zgodnie z normami UE</li><li>Bez znanych substancji zaburzających gospodarkę hormonalną</li></ul><p>Tworzymy żele pod prysznic zgodnie z rygorystycznymi europejskimi normami kosmetycznymi</p>",
+            "mobile_content": "",
+            "font_size": 16,
+            "text_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "heading_C4wDpL",
+        "text_EadgxE"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-1",
+        "background_color": "#ffffff",
+        "image": "shopify://shop_images/PRODUCTION.webp",
+        "video": "shopify://files/videos/MAGYX-SITE02.mp4",
+        "rounded_image": true,
+        "eyebrow": "Bez szkodliwej chemii",
+        "layout": "split",
+        "image_placement": "1",
+        "mobile_image_placement": "under_heading",
+        "button_text": "",
+        "button_url": "",
+        "columns_gap": 40,
+        "rows_gap": 20,
+        "content_alignment": "center",
+        "blocks_gap": 24,
         "padding_top": 72,
-        "padding_bottom": 72
+        "padding_bottom": 72,
+        "mobile_padding_top": 40,
+        "mobile_padding_bottom": 40
       }
     },
     "floating_atc_iegLJM": {
       "type": "floating-atc",
       "name": "Floating ATC",
       "settings": {}
+    },
+    "fmx_product_rail": {
+      "type": "fmx-product-rail",
+      "settings": {
+        "heading": "Odkryj nasze nowe zapachy",
+        "collection": "utique-zel-pod-prysznic",
+        "products_count": 10,
+        "color_scheme": "scheme-1",
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
     }
   },
   "order": [
     "main",
-    "new_scents_rail",
+    "fmx_product_rail",
     "faq_gel",
-    "scent_notes_gel",
+    "ph_benefits",
+    "ph_duo",
+    "ph_layering",
     "stacks_up_gel",
-    "image_and_text_gel",
     "massive_review_hBB37C",
     "massive_review_Ky3WdJ",
+    "new_scents_rail",
+    "scent_notes_gel",
+    "image_and_text_gel",
     "floating_atc_iegLJM"
   ]
 }

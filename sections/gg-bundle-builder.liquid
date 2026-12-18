@@ -297,6 +297,8 @@
               -%}
               {%- capture bb_meta -%}{% render 'gg-scent-meta', product: p, variant: v, inspired_word: bb_word %}{%- endcapture -%}
               {%- assign bb_m = bb_meta | split: '~|~' -%}
+              {%- comment -%} Tile image: the scent's designer compare image (custom.compare_image), else the product photo {%- endcomment -%}
+              {%- assign bb_pimg = p.metafields.custom.compare_image.value | default: p.featured_image -%}
               {%- comment -%} Titles through polish-store-text (some admin titles are still German), unescaped for json {%- endcomment -%}
               {%- capture bb_title -%}{%- render 'polish-store-text', text: p.title -%}{%- endcapture -%}
               {%- liquid
@@ -331,7 +333,7 @@
                 endfor
               -%}
               {%- if bb_count > 0 -%},{%- endif -%}
-              {"v":"{{ v.id }}","pid":{{ p.id }},"n":{{ bb_n | json }},"t":{{ bb_t | json }},"s":{{ bb_s | json }},"i":{{ bb_m[1] | default: '' | strip | json }},"o":{{ bb_m[2] | default: '' | strip | json }},"f":{{ p_fam | json }},"k":{{ bb_k | strip | json }},"g":"{{ p_g }}","b":{{ p_best }},"w":{{ p_new }},"p":{{ v.price }},"img":{%- if p.featured_image != blank -%}{{ p.featured_image | image_url: width: 400 | json }}{%- else -%}""{%- endif -%},"c":{{ bb_m[4] | default: p.title | strip | json }}}
+              {"v":"{{ v.id }}","pid":{{ p.id }},"n":{{ bb_n | json }},"t":{{ bb_t | json }},"s":{{ bb_s | json }},"i":{{ bb_m[1] | default: '' | strip | json }},"o":{{ bb_m[2] | default: '' | strip | json }},"f":{{ p_fam | json }},"k":{{ bb_k | strip | json }},"g":"{{ p_g }}","b":{{ p_best }},"w":{{ p_new }},"p":{{ v.price }},"img":{%- if bb_pimg != blank -%}{{ bb_pimg | image_url: width: 400 | json }}{%- else -%}""{%- endif -%},"c":{{ bb_m[4] | default: p.title | strip | json }}}
               {%- assign bb_count = bb_count | plus: 1 -%}
             {%- endunless -%}
           {%- endfor -%}

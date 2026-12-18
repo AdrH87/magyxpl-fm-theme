@@ -12,7 +12,7 @@
   FM contract kept for the price-test app: the outer element stays an <a>, the price span keeps .ab-current-price,
   and no .product-card-wrapper[data-variant-id] is added here.
   Price = the first available variant (sold-out products fall back to the first variant; the card still links).
-  Badges (top-left, FM): Sold out / Bestseller as white pm-badge. The offer text (settings.product_card_promo_text)
+  Badges (top-left, FM): Sold out / Bestseller as white pm-badge; Pheromone+ (tag pheromone) as ink pm-badge, as on tryscent.co. The offer text (settings.product_card_promo_text)
   shows only in the bottom strip, snippets/card-promo-marquee.liquid.
 
   tryscent.eu store data:
@@ -70,6 +70,11 @@
   if pm_bestseller
     assign pm_badge_count = pm_badge_count | plus: 1
   endif
+  assign pm_phero = false
+  if product.tags contains 'pheromone'
+    assign pm_phero = true
+    assign pm_badge_count = pm_badge_count | plus: 1
+  endif
 
   assign pm_inspired = product.metafields.custom.inspired_by.value
 -%}
@@ -97,6 +102,9 @@
         {%- endif -%}
         {%- if pm_bestseller -%}
           <span class="pm-badge">{{ 'premium.card.bestseller' | t }}</span>
+        {%- endif -%}
+        {%- if pm_phero -%}
+          <span class="pm-badge pm-badge--ink">Pheromone+</span>
         {%- endif -%}
       </div>
     {%- endif -%}

@@ -11,6 +11,7 @@
 
   Accepts:
   - gel_collection: {String} handle of the shower gel collection (optional)
+  - show_bundles: {Boolean} false hides the 2 + 1 / 3 + 2 tiers and sells single gels only (default: true)
 {% endcomment %}
 {% liquid
   assign product_form_id = 'product-form-' | append: section.id
@@ -49,6 +50,11 @@
     # Theme editor only: show the tiers so the template can be previewed, with a note. Shoppers never see this.
     assign gel_bundles = true
     assign gel_preview_note = 'Tylko w edytorze: ten produkt nie należy do kolekcji top-sellers, więc klienci nie zobaczą zestawów 2 + 1 i 3 + 2.'
+  endif
+
+  if show_bundles == false
+    assign gel_bundles = false
+    assign gel_preview_note = ''
   endif
 
   assign bonus_pool = collections['top-sellers'].products

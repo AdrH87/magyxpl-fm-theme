@@ -489,6 +489,17 @@
                         assign pm_gender = 'unisex'
                       endif
                     endfor
+                    # No gender tag: custom.gender ("Kobieta" / "Mężczyzna" / "Unisex"), as on tryscent.co
+                    if pm_gender == ''
+                      assign pm_gender_meta = product.metafields.custom.gender.value | downcase
+                      if pm_gender_meta contains 'unisex'
+                        assign pm_gender = 'unisex'
+                      elsif pm_gender_meta contains 'kobiet'
+                        assign pm_gender = 'women'
+                      elsif pm_gender_meta contains 'mężczy'
+                        assign pm_gender = 'men'
+                      endif
+                    endif
                     assign pm_eyebrow = ''
                     if pm_gender == 'men'
                       assign pm_eyebrow = 'premium.pdp.for_him' | t

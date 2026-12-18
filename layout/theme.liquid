@@ -23,16 +23,19 @@
     {%- endunless -%}
 
     <title>
+      {%- if request.page_type == 'index' -%}Zamienniki perfum, perfumy lane i inspirowane | Magyx{%- else -%}
       {{ page_title }}
       {%- if current_tags %}
         &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
       {%- if current_page != 1 %}
         &ndash; Page {{ current_page }}{% endif -%}
       {%- unless page_title contains shop.name %}
-        &ndash; {{ shop.name }}{% endunless -%}
+        &ndash; {{ shop.name }}{% endunless -%}{%- endif -%}
     </title>
 
-    {% if page_description %}
+    {% if request.page_type == 'index' %}
+      <meta name="description" content="Zamienniki perfum znanych marek: perfumy inspirowane i gotowe flakony zamiast perfum lanych. Woda perfumowana 50 i 100 ml, dostawa w 2-4 dni, 60 dni gwarancji satysfakcji.">
+    {% elsif page_description %}
       <meta name="description" content="{{ page_description | escape }}">
     {% endif %}
 
