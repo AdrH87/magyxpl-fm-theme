@@ -9,106 +9,53 @@
  */
 {
   "sections": {
-    "collection_hero_P7jePR": {
-      "type": "collection-hero",
-      "name": "Collection Hero",
-      "settings": {
-        "layout": "compact",
-        "show_breadcrumbs": true,
-        "breadcrumb_home_label": "Strona główna",
-        "show_rating_badge": false,
-        "rating_text": "Sprawdzone przez ponad 10 000 miłośników zapachów"
-      }
-    },
-    "fuel01_byo": {
-      "type": "fuel01-byo",
+    "utique_hero": {
+      "type": "utique-line-hero",
       "blocks": {
-        "perk_hours": {
-          "type": "fuel01_perk",
+        "point_1": {
+          "type": "point",
           "settings": {
-            "icon_asset": "fuel01-perk-hours.png",
-            "title": "Trwałość do 12 godzin",
-            "text": "Zapach na cały dzień."
+            "title": "Pasuje do perfum UTIQUE",
+            "text": "Ta sama kompozycja zapachowa – nakładaj warstwami, a zapach trzyma dłużej."
           }
         },
-        "perk_guarantee": {
-          "type": "fuel01_perk",
+        "point_2": {
+          "type": "point",
           "settings": {
-            "icon_asset": "fuel01-perk-guarantee.png",
-            "title": "60 dni gwarancji",
-            "text": "Zwrot pieniędzy w ciągu 60 dni."
+            "title": "Biohydration Plus™",
+            "text": "Zapobiega utracie wody podczas mycia, więc skóra się nie przesusza."
           }
         },
-        "perk_quality": {
-          "type": "fuel01_perk",
+        "point_3": {
+          "type": "point",
           "settings": {
-            "icon_asset": "fuel01-perk-quality.png",
-            "title": "Wyprodukowano w Europie",
-            "text": "Zgodnie z europejskimi normami perfumeryjnymi."
+            "title": "Aksamitna piana, gładka skóra",
+            "text": "Whitesense™ – róża, jaśmin i stokrotka dają jedwabiście gładką skórę."
           }
         },
-        "perk_eu": {
-          "type": "fuel01_perk",
+        "point_4": {
+          "type": "point",
           "settings": {
-            "icon_asset": "fuel01-perk-eu.png",
-            "title": "Bez ftalanów i parabenów",
-            "text": "Czysty skład."
+            "title": "Feromony w formule",
+            "text": "Bezwonne molekuły pod zapachem wzmacniają to, jak jest zauważany."
           }
         }
       },
       "block_order": [
-        "perk_hours",
-        "perk_guarantee",
-        "perk_quality",
-        "perk_eu"
+        "point_1",
+        "point_2",
+        "point_3",
+        "point_4"
       ],
       "settings": {
-        "heading": "Skomponuj własny zestaw",
-        "subheading": "3 × 100 ml perfum, czwarty zapach gratis",
-        "subheading_2": "Wybierz ulubione zapachy i oszczędzaj więcej.",
-        "slot_label": "Wybierz zapach",
-        "free_slot_label": "Twój 4. zapach",
-        "free_slot_sub": "GRATIS",
-        "free_pill_label": "GRATIS",
-        "counter_text": "Wybrano [selected] z [total]",
-        "hint_text": "Dodaj jeszcze 1 zapach, a kolejny dostaniesz gratis!",
-        "hint_text_one": "Dodaj jeszcze 1 zapach, a kolejny dostaniesz gratis!",
-        "done_text": "Twój zestaw jest gotowy!",
-        "total_label": "Cena regularna (4 × 100 ml)",
-        "discount_label": "Rabat (1 zapach gratis)",
-        "price_label": "Twoja cena",
-        "savings_label": "Oszczędzasz",
-        "search_placeholder": "Znajdź swój zapach",
-        "cta_label": "Dodaj",
-        "cta_next_label": "Dodaj w kroku [n]",
-        "cta_added_label": "Dodano w kroku [n]",
-        "empty_text": "Żaden zapach nie pasuje do wyszukiwania.",
-        "reveal_label": "Zobacz więcej!",
-        "sticky_price_label": "Twoja cena",
-        "sticky_cta_view": "Zobacz swój zestaw ([count])",
-        "sticky_cta_checkout": "Przejdź do kasy"
-      }
-    },
-    "banner": {
-      "type": "main-collection-banner",
-      "disabled": true,
-      "settings": {
-        "show_collection_description": false,
-        "show_collection_image": false,
-        "color_scheme": "scheme-2"
-      }
-    },
-    "popular_products_F6w4h9": {
-      "type": "popular-products",
-      "disabled": true,
-      "name": "Popular Products",
-      "settings": {
-        "background_color": "#ffffff",
-        "heading": "Kupuj więcej i oszczędzaj!",
-        "collection": "bundle-save",
-        "show_all_button_text": "Zobacz więcej!",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "eyebrow": "LUKSUSOWY ŻEL UTIQUE",
+        "heading": "Z feromonami. Stworzony, by go zauważano.",
+        "text": "<p>Zamienia rytuał pod prysznicem w fascynujące doświadczenie – z tą samą kompozycją zapachową co perfumy UTIQUE. Zacznij zapach pod prysznicem, dopełnij perfumami i przyciągaj spojrzenia przez cały dzień.</p>",
+        "button_label": "",
+        "note": "Wegański · 60 dni gwarancji zwrotu pieniędzy",
+        "image": "",
+        "background_color": "#faf9f6",
+        "accent_color": "#121212"
       }
     },
     "product-grid": {
@@ -130,17 +77,18 @@
         "products_per_page": 16,
         "columns_desktop": 4,
         "columns_mobile": "2",
-        "color_scheme": "scheme-1",
-        "image_ratio": "square",
+        "color_scheme": "scheme-2",
+        "image_ratio": "adapt",
         "image_shape": "default",
         "show_secondary_image": false,
         "show_vendor": false,
         "show_rating": true,
         "quick_add": "none",
         "enable_filtering": true,
-        "filter_type": "drawer",
+        "filter_type": "horizontal",
         "enable_sorting": true,
         "toolbar_style": "pills",
+        "filters_clear_label": "Usuń wszystko",
         "enable_search": true,
         "search_placeholder": "Szukaj: marka, zapach lub numer",
         "search_results_text": "Wyniki dla „[query]”: [count]",
@@ -148,75 +96,13 @@
         "search_empty_text": "Brak wyników dla „[query]”. Wpisz markę albo nazwę oryginału.",
         "search_loading_text": "Szukamy we wszystkich zapachach…",
         "search_clear_label": "Wyczyść wyszukiwanie",
-        "padding_top": 0,
-        "padding_bottom": 48
-      }
-    },
-    "image_with_text_guarantee": {
-      "type": "image-with-text",
-      "blocks": {
-        "caption_pm": {
-          "type": "caption",
-          "settings": {
-            "caption": "60-dniowa gwarancja zwrotu pieniędzy",
-            "text_style": "caption-with-letter-spacing",
-            "text_size": "small"
-          }
-        },
-        "heading_pm": {
-          "type": "heading",
-          "settings": {
-            "heading": "Wypróbuj, potem zdecyduj",
-            "heading_size": "h2"
-          }
-        },
-        "text_pm": {
-          "type": "text",
-          "settings": {
-            "text": "<p>W MagyX tworzymy zapachy, w których masz czuć się świetnie. Dlatego dajemy 60 dni gwarancji zwrotu pieniędzy: kupujesz bez ryzyka.</p><p>Jeśli zapach Cię nie zachwyci, odeślij go w ciągu 60 dni, a zwrócimy Ci pieniądze. Bez zbędnych formalności i bez stresu, aż znajdziesz zapach, który naprawdę pokochasz.</p>",
-            "text_style": "body"
-          }
-        },
-        "button_pm": {
-          "type": "button",
-          "settings": {
-            "button_label": "Zasady zwrotów",
-            "button_link": "/policies/refund-policy",
-            "button_style_secondary": true
-          }
-        }
-      },
-      "block_order": [
-        "caption_pm",
-        "heading_pm",
-        "text_pm",
-        "button_pm"
-      ],
-      "name": "Guarantee",
-      "settings": {
-        "image": "shopify://shop_images/MAGYX_Site_02_1.webp",
-        "video": "shopify://files/videos/MAGYX-SITE02.mp4",
-        "height": "medium",
-        "desktop_image_width": "large",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "overlap",
-        "desktop_content_position": "middle",
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "scheme-1",
-        "color_scheme": "scheme-1",
-        "padding_top": 80,
-        "padding_bottom": 80
+        "padding_top": 36,
+        "padding_bottom": 40
       }
     }
   },
   "order": [
-    "collection_hero_P7jePR",
-    "fuel01_byo",
-    "banner",
-    "popular_products_F6w4h9",
-    "product-grid",
-    "image_with_text_guarantee"
+    "utique_hero",
+    "product-grid"
   ]
 }

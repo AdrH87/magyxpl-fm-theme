@@ -20,6 +20,8 @@
   facets.js, so the hooks it reads keep their Dawn names: form#FacetFiltersForm, #FacetsWrapperDesktop,
   .js-filter details with Details-* ids, .facets__summary, .facets-wrap, .active-facets-desktop,
   facet-remove, price-range.
+  UTIQUE gel collection (pills): once the gender filter (custom.gender) exists, it shows as "Płeć" in place
+  of the product type filter, as on tryscent.co; every other pill row skips the gender filter.
 {% endcomment %}
 
 {%- liquid
@@ -37,8 +39,12 @@
 {%- if filter_type == 'pills' -%}
   {%- liquid
     assign pm_active_total = 0
+    assign pm_gender = false
     if enable_filtering
       for filter in results.filters
+        if filter.param_name == 'filter.p.m.custom.gender' and results.handle == 'utique-zel-pod-prysznic'
+          assign pm_gender = true
+        endif
         if filter.type == 'price_range'
           if filter.min_value.value != null or filter.max_value.value != null
             assign pm_active_total = pm_active_total | plus: 1
@@ -112,6 +118,17 @@
           {%- if enable_filtering -%}
             {%- for filter in results.filters -%}
               {%- liquid
+                if filter.param_name == 'filter.p.m.custom.gender'
+                  unless pm_gender
+                    continue
+                  endunless
+                elsif pm_gender and filter.param_name == 'filter.p.product_type'
+                  continue
+                endif
+                assign pm_label = filter.label
+                if filter.param_name == 'filter.p.m.custom.gender'
+                  assign pm_label = 'Płeć'
+                endif
                 assign pm_n = filter.active_values.size
                 if filter.type == 'price_range'
                   assign pm_n = 0
@@ -129,9 +146,9 @@
                   >
                     <summary
                       class="pm-facets__summary facets__summary"
-                      aria-label="{{ filter.label | escape }} ({{ 'products.facets.filters_selected.one' | t: count: pm_n }})"
+                      aria-label="{{ pm_label | escape }} ({{ 'products.facets.filters_selected.one' | t: count: pm_n }})"
                     >
-                      <span class="pm-facets__label">{{ filter.label | escape }}</span>
+                      <span class="pm-facets__label">{{ pm_label | escape }}</span>
                       {%- if pm_n > 0 -%}
                         <span class="pm-facets__badge">({{ pm_n }})</span>
                       {%- endif -%}
@@ -139,7 +156,7 @@
                     </summary>
                     <div id="Facet-{{ forloop.index }}-{{ section.id }}" class="pm-facets__panel">
                       <fieldset class="pm-facets__wrap facets-wrap">
-                        <legend class="visually-hidden">{{ filter.label | escape }}</legend>
+                        <legend class="visually-hidden">{{ pm_label | escape }}</legend>
                         {%- liquid
                           assign sorted_values = filter.values
                           # Keep the selected values grouped together when operator is AND
@@ -200,7 +217,7 @@
                     data-index="{{ forloop.index }}"
                   >
                     <summary class="pm-facets__summary facets__summary">
-                      <span class="pm-facets__label">{{ filter.label | escape }}</span>
+                      <span class="pm-facets__label">{{ pm_label | escape }}</span>
                       {%- if pm_n > 0 -%}
                         <span class="pm-facets__badge">(1)</span>
                       {%- endif -%}
@@ -266,10 +283,16 @@
         <div class="pm-facets__active active-facets-desktop">
           {%- if pm_active_total > 0 -%}
             {%- for filter in results.filters -%}
+              {%- liquid
+                assign pm_label = filter.label
+                if filter.param_name == 'filter.p.m.custom.gender'
+                  assign pm_label = 'Płeć'
+                endif
+              -%}
               {%- for value in filter.active_values -%}
                 <facet-remove class="pm-facets__chip-wrap">
                   <a href="{{ value.url_to_remove }}" class="pm-facets__chip">
-                    <span>{{ filter.label | escape }}: {{ value.label | escape }}</span>
+                    <span>{{ pm_label | escape }}: {{ value.label | escape }}</span>
                     {% render 'pm-icon', icon: 'close', size: 12, stroke: 2, class: 'pm-facets__chip-x' %}
                     <span class="visually-hidden">{{ 'products.facets.clear_filter' | t }}</span>
                   </a>
