@@ -1,0 +1,108 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "utique_hero": {
+      "type": "utique-line-hero",
+      "blocks": {
+        "point_1": {
+          "type": "point",
+          "settings": {
+            "title": "Pasuje do perfum UTIQUE",
+            "text": "Ta sama kompozycja zapachowa – nakładaj warstwami, a zapach trzyma dłużej."
+          }
+        },
+        "point_2": {
+          "type": "point",
+          "settings": {
+            "title": "Biohydration Plus™",
+            "text": "Zapobiega utracie wody podczas mycia, więc skóra się nie przesusza."
+          }
+        },
+        "point_3": {
+          "type": "point",
+          "settings": {
+            "title": "Aksamitna piana, gładka skóra",
+            "text": "Whitesense™ – róża, jaśmin i stokrotka dają jedwabiście gładką skórę."
+          }
+        },
+        "point_4": {
+          "type": "point",
+          "settings": {
+            "title": "Feromony w formule",
+            "text": "Bezwonne molekuły pod zapachem wzmacniają to, jak jest zauważany."
+          }
+        }
+      },
+      "block_order": [
+        "point_1",
+        "point_2",
+        "point_3",
+        "point_4"
+      ],
+      "settings": {
+        "eyebrow": "LUKSUSOWY ŻEL UTIQUE",
+        "heading": "Z feromonami. Stworzony, by go zauważano.",
+        "text": "<p>Zamienia rytuał pod prysznicem w fascynujące doświadczenie – z tą samą kompozycją zapachową co perfumy UTIQUE. Zacznij zapach pod prysznicem, dopełnij perfumami i przyciągaj spojrzenia przez cały dzień.</p>",
+        "button_label": "",
+        "note": "Wegański · 60 dni gwarancji zwrotu pieniędzy",
+        "image": "",
+        "background_color": "#faf9f6",
+        "accent_color": "#121212"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "blocks": {
+        "featured_product_WYiyqw": {
+          "type": "featured_product",
+          "disabled": true,
+          "settings": {
+            "position": 1,
+            "product": "3x-100ml-perfume-bottles-1"
+          }
+        }
+      },
+      "block_order": [
+        "featured_product_WYiyqw"
+      ],
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-2",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "toolbar_style": "pills",
+        "filters_clear_label": "Usuń wszystko",
+        "enable_search": true,
+        "search_placeholder": "Szukaj: marka, zapach lub numer",
+        "search_results_text": "Wyniki dla „[query]”: [count]",
+        "search_result_text": "Wyniki dla „[query]”: 1",
+        "search_empty_text": "Brak wyników dla „[query]”. Wpisz markę albo nazwę oryginału.",
+        "search_loading_text": "Szukamy we wszystkich zapachach…",
+        "search_clear_label": "Wyczyść wyszukiwanie",
+        "padding_top": 36,
+        "padding_bottom": 40
+      }
+    }
+  },
+  "order": [
+    "utique_hero",
+    "product-grid"
+  ]
+}

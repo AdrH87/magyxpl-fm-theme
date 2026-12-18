@@ -7,7 +7,8 @@
   see bundle-image-alt / storefront-country) followed by the shared marketing images in the page language (Polish by default).
   Editorial product page (1:1 FM pass, 30.10.2026): FM's gallery, i.e. the product image only (no marketing slides)
   plus FM's "~95% scent match" tag; the classic callers keep their marketing images.
-  Exception: product.tsr-fm-utique-shower-gel adds its own shower gel marketing images (see extra_images).
+  Exception: product.tsr-fm-utique-shower-gel adds its own shower gel marketing images (see extra_images)
+  and is a slider at every width, with arrows, a "1 / 3" counter and thumbnails under the image (see gel_slider).
 {% endcomment %}
 {% if product == blank %}
   {% assign product = product_param %}
@@ -49,7 +50,9 @@
   # (matched by entry ID), in every language, so the perfume images never show on gels and the gel images never show elsewhere.
   assign extra_images = marketing_images
   assign gel_images = false
+  assign gel_slider = false
   if template.suffix == 'tsr-fm-utique-shower-gel' and section.settings.layout != blank
+    assign gel_slider = pm_editorial
     unless product.tags contains 'own_gallery'
       for entry in shop.metaobjects['marketing_images'].values
         assign entry_id = entry.system.id | append: ''
@@ -104,14 +107,17 @@
   if pm_editorial == false and product.tags contains 'local_image'
     assign marketing_width = 450
   endif
-  # Gel images sit 2-up on desktop, so they load at most 1000px wide (see srcset below)
+  # Gel images load at most 1000px wide (see srcset below)
   if gel_images
     assign marketing_width = 800
   endif
   assign slide_index = 0
 %}
 
-<div id="pm-gallery-{{ gid }}" class="{% if pm_editorial %}pm-gallery{% else %}sticky top-6{% endif %}">
+<div id="pm-gallery-{{ gid }}" class="{% if pm_editorial %}pm-gallery{% if gel_slider %} pm-gallery--slider{% endif %}{% else %}sticky top-6{% endif %}">
+  {%- if gel_slider -%}
+    {{ 'ph-pheromone.css' | asset_url | stylesheet_tag }}
+  {%- endif -%}
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <div class="{% if pm_editorial %}pm-gallery__row{% else %}flex -mx-[15px] md:mx-0{% endif %}">
@@ -172,7 +178,7 @@
               src="{{ image | image_url: width: marketing_width }}"
               {% if gel_images %}
                 srcset="{{ image | image_url: width: 400 }} 400w, {{ image | image_url: width: 600 }} 600w, {{ image | image_url: width: 800 }} 800w, {{ image | image_url: width: 1000 }} 1000w"
-                sizes="(min-width: 990px) 25vw, calc(100vw - 68px)"
+                sizes="(min-width: 1348px) 732px, (min-width: 990px) 55vw, 100vw"
               {% endif %}
               alt="{{ image.alt | escape }}"
               height="{{ image.height }}"
@@ -241,7 +247,10 @@
       </div>
     {%- endif -%}
   </div>
-  <div{% if pm_editorial %} class="pm-gallery__side"{% endif %}>
+  <div{% if pm_editorial %} class="pm-gallery__side"{% endif %}{% if gel_slider and slide_index < 2 %} hidden{% endif %}>
+    {%- if gel_slider -%}
+      <p class="pm-gallery__count"><span id="productCount-{{ gid }}">1</span> / {{ slide_index }}</p>
+    {%- endif -%}
     <div id="productThumbnails-{{ gid }}" class="swiper {% if pm_editorial %}pm-gallery__thumbs{% else %}mt-4{% endif %}">
       <div class="swiper-wrapper{% unless pm_editorial %} [&>.swiper-slide-thumb-active]:border-black [&>.swiper-slide-thumb-active]:opacity-100{% endunless %}">
         {%- for image in product.images -%}
@@ -353,7 +362,9 @@
       // Swiper slider for product images with thumbnail sync.
       // Editorial layout: Swiper only below 990px; from 990 the CSS grid stack takes over
       // (no init at load, destroy(true, true) when the viewport crosses up, re-init when it crosses down).
+      // gelSlider (shower gel template): Swiper at every width, thumbnails in a row under the image.
       var editorial = {{ pm_editorial | json }};
+      var gelSlider = {{ gel_slider | json }};
       var gallery = document.getElementById('pm-gallery-{{ gid }}');
       var mainSwiper = null;
       var thumbsSwiper = null;
@@ -361,7 +372,13 @@
       function build() {
         if (mainSwiper || typeof Swiper === 'undefined') return;
 
-        thumbsSwiper = new Swiper('#productThumbnails-{{ gid }}', editorial ? {
+        thumbsSwiper = new Swiper('#productThumbnails-{{ gid }}', gelSlider ? {
+          slidesPerView: 'auto',
+          spaceBetween: 12,
+          freeMode: true,
+          watchSlidesProgress: true,
+          watchOverflow: true
+        } : editorial ? {
           slidesPerView: 'auto',
           spaceBetween: 4,
           freeMode: true,
@@ -384,7 +401,21 @@
           }
         });
 
-        mainSwiper = new Swiper('#productSwiper-{{ gid }}', editorial ? {
+        mainSwiper = new Swiper('#productSwiper-{{ gid }}', gelSlider ? {
+          slidesPerView: 1,
+          spaceBetween: 0,
+          observer: true,
+          observeParents: true,
+          navigation: {
+            prevEl: '#productSwiperPrev-{{ gid }}',
+            nextEl: '#productSwiperNext-{{ gid }}'
+          },
+          a11y: {
+            prevSlideMessage: {{ 'general.slider.previous_slide' | t | json }},
+            nextSlideMessage: {{ 'general.slider.next_slide' | t | json }}
+          },
+          thumbs: { swiper: thumbsSwiper }
+        } : editorial ? {
           slidesPerView: 1,
           spaceBetween: 0,
           observer: true,
@@ -406,6 +437,9 @@
             800: { slidesPerView: 1, spaceBetween: 20 }
           }
         });
+
+        var count = gelSlider && document.getElementById('productCount-{{ gid }}');
+        if (count) mainSwiper.on('slideChange', function () { count.textContent = mainSwiper.activeIndex + 1; });
 
         if (gallery) gallery.classList.remove('is-stacked');
       }
@@ -455,7 +489,7 @@
         if (window.Weglot && typeof Weglot.on === 'function') Weglot.on('languageChanged', changeLocalImages);
         {% endif %}
 
-        if (!editorial || !window.matchMedia) { build(); return; }
+        if (!editorial || gelSlider || !window.matchMedia) { build(); return; }
         var mq = window.matchMedia('(min-width: 990px)');
         function apply() { if (mq.matches) destroy(); else build(); }
         apply();

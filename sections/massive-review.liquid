@@ -13,6 +13,19 @@
   if verified_text == blank
     assign verified_text = 'sections.massive_review.verified_buyer' | t
   endif
+  # Rating line: the shop's live Judge.me totals (all_reviews_rating / all_reviews_count), homepage hero format
+  # "4,7/5 · 5902 opinii". Judge.me switch off, no totals, or an empty text = the saved text.
+  assign mr_review_text = section.settings.review_text
+  if section.settings.review_from_judgeme and mr_review_text != blank
+    assign jm_rating = shop.metafields.judgeme.all_reviews_rating.value | default: shop.metafields.judgeme.all_reviews_rating | plus: 0
+    assign jm_count = shop.metafields.judgeme.all_reviews_count.value | default: shop.metafields.judgeme.all_reviews_count | plus: 0
+    if jm_rating > 0 and jm_count > 0
+      assign jm_rating_text = jm_rating | round: 1 | append: '' | replace: '.', ','
+      assign jm_count_text = 'premium.reviews.count' | t: count: jm_count
+      assign mr_review_text = jm_rating_text | append: '/5 · ' | append: jm_count_text
+      assign header_rating = jm_rating
+    endif
+  endif
 -%}
 {%- style -%}
   .premium .pm-reviews--{{ section.id }} {
@@ -35,10 +48,10 @@
   <div class="page-width">
     <div class="pm-reviews__head">
       <h2 class="pm-h2 pm-reviews__heading">{{ section.settings.heading }}</h2>
-      {%- if section.settings.review_text != blank -%}
+      {%- if mr_review_text != blank -%}
         <div class="pm-reviews__rating">
           {% render 'pm-stars', rating: header_rating, size: 12 %}
-          <span class="pm-small pm-muted">{{ section.settings.review_text }}</span>
+          <span class="pm-small pm-muted">{{ mr_review_text }}</span>
         </div>
       {%- endif -%}
     </div>
@@ -298,6 +311,13 @@
         "id": "review_text",
         "label": "Review Text",
         "info": "Shown next to the stars in the header. Empty = no rating line."
+      },
+      {
+        "type": "checkbox",
+        "id": "review_from_judgeme",
+        "label": "Live Judge.me rating",
+        "default": true,
+        "info": "On: the rating line shows the store's Judge.me rating and review count (4,7/5 · 5902 opinii). Off or no Judge.me numbers: the text above."
       },
       {
         "type": "range",
